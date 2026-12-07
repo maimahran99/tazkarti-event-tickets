@@ -1,0 +1,3118 @@
+{
+  "categories": [
+    {
+      "id": "135",
+      "name": "Taha Desouky",
+      "image": "assets/events/categories/category-135.webp",
+      "count": "3 listings ↗"
+    },
+    {
+      "id": "138",
+      "name": "X Concert",
+      "image": "assets/events/categories/category-138.webp",
+      "count": "1 listings ↗"
+    },
+    {
+      "id": "139",
+      "name": "Law Benheb",
+      "image": "assets/events/categories/category-139.webp",
+      "count": "1 listings ↗"
+    },
+    {
+      "id": "127",
+      "name": "Neo Gen Conference",
+      "image": "assets/events/categories/category-127.webp",
+      "count": "1 listings ↗"
+    },
+    {
+      "id": "3",
+      "name": "Cairo Opera House",
+      "image": "assets/events/categories/category-3.webp",
+      "count": "28 listings ↗"
+    },
+    {
+      "id": "10",
+      "name": "Gomhouria Theatre",
+      "image": "assets/events/categories/category-10.webp",
+      "count": "8 listings ↗"
+    },
+    {
+      "id": "20",
+      "name": "Sayed Darwish Theatre",
+      "image": "assets/events/categories/category-20.webp",
+      "count": "11 listings ↗"
+    },
+    {
+      "id": "11",
+      "name": "Arabic Music Institute",
+      "image": "assets/events/categories/category-11.webp",
+      "count": "7 listings ↗"
+    },
+    {
+      "id": "6",
+      "name": "Damanhour Theatre",
+      "image": "assets/events/categories/category-6.webp",
+      "count": "3 listings ↗"
+    }
+  ],
+  "events": [
+    {
+      "id": "2257",
+      "categoryId": "10",
+      "days": [
+        "2026-12-11"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/8f1d7fe8-f7f8-4695-9f20-448d84f6c5db.png.webp",
+      "when": "Fri, 11 Dec · 20:00",
+      "title": "Emaa El Samaa Concert - Samaa Ibrahim",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2221",
+      "categoryId": "10",
+      "days": [
+        "2026-12-13"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/3d6901e2-3b2f-49ec-adee-6ddb382c0fbc.png.webp",
+      "when": "Sun, 13 Dec · 20:00",
+      "title": "Heritage Arab Music Ensemble",
+      "price": "From EGP 185"
+    },
+    {
+      "id": "2222",
+      "categoryId": "10",
+      "days": [
+        "2026-12-16"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/66a47fbf-e4f7-4e0d-a5f6-1df0f1cf06c5.jpeg.webp",
+      "when": "Wed, 16 Dec · 20:00",
+      "title": "\"She\" performance -Forsan El Sharq Heritage Company",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2223",
+      "categoryId": "10",
+      "days": [
+        "2026-12-17"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/499e973c-81b6-4254-b5ae-1940f51611f9.jpeg.webp",
+      "when": "Thu, 17 Dec · 20:00",
+      "title": "\"She\" performance -Forsan El Sharq Heritage Company",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2224",
+      "categoryId": "10",
+      "days": [
+        "2026-12-18"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/ca8cba32-ca5b-47ee-a874-e1b3c3bf7f8c.jpeg.webp",
+      "when": "Fri, 18 Dec · 20:00",
+      "title": "Oud House Concerts",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2225",
+      "categoryId": "10",
+      "days": [
+        "2026-12-23"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/0d95e6ff-aa88-4611-b412-22f7de197bac.jpeg.webp",
+      "when": "Wed, 23 Dec · 20:00",
+      "title": "Neveen Allouba & Friends - Christmas Concert",
+      "price": "From EGP 310"
+    },
+    {
+      "id": "2226",
+      "categoryId": "10",
+      "days": [
+        "2026-12-24"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/868ecd9b-33ba-4b6b-83a1-e9206aef0da2.jpeg.webp",
+      "when": "Thu, 24 Dec · 20:00",
+      "title": "Abdel Halim Nowera Ensemble for Arab Music",
+      "price": "From EGP 185"
+    },
+    {
+      "id": "2227",
+      "categoryId": "10",
+      "days": [
+        "2026-12-25"
+      ],
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/c463627c-2b36-4746-af28-5cd671f29532.png.webp",
+      "when": "Fri, 25 Dec · 20:00",
+      "title": "Hos Erouf Choir - Christmas Concert",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2255",
+      "categoryId": "11",
+      "days": [
+        "2026-12-10"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/c8aa272f-241a-421e-8629-69b6c79a7a08.png.webp",
+      "when": "Thu, 10 Dec · 20:00",
+      "title": "Zay El Hawa Ensemble",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2213",
+      "categoryId": "11",
+      "days": [
+        "2026-12-11"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/38980b45-9214-4ba3-9691-a74114626299.png.webp",
+      "when": "Fri, 11 Dec · 20:00",
+      "title": "Wahabiat",
+      "price": "From EGP 310"
+    },
+    {
+      "id": "2214",
+      "categoryId": "11",
+      "days": [
+        "2026-12-18"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/96b952ac-5e16-42f5-90a0-82b2d94bc78a.jpeg.webp",
+      "when": "Fri, 18 Dec · 20:00",
+      "title": "Saeed Osman & Shomou Ensemble",
+      "price": "From EGP 210"
+    },
+    {
+      "id": "2215",
+      "categoryId": "11",
+      "days": [
+        "2026-12-20"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/5b66bc9d-96fb-4873-9d74-bfb6baf06878.jpeg.webp",
+      "when": "Sun, 20 Dec · 20:00",
+      "title": "Talents Development Center Concert",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2216",
+      "categoryId": "11",
+      "days": [
+        "2026-12-25"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/9ca79515-44fb-4fea-b870-19106e86ac87.jpeg.webp",
+      "when": "Fri, 25 Dec · 20:00",
+      "title": "El Hefny Center – Special Needs Department",
+      "price": "From EGP 160"
+    },
+    {
+      "id": "2217",
+      "categoryId": "11",
+      "days": [
+        "2026-12-27"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/d4982d24-9957-4e96-9995-a1c1f28f6e6b.jpeg.webp",
+      "when": "Sun, 27 Dec · 20:00",
+      "title": "Heritage Arab Music Ensemble",
+      "price": "From EGP 310"
+    },
+    {
+      "id": "2218",
+      "categoryId": "11",
+      "days": [
+        "2026-12-31"
+      ],
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/00629551-b6de-41db-b99c-d72b7b4bd169.jpeg.webp",
+      "when": "Thu, 31 Dec · 20:00",
+      "title": "Kulthumiat",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2179",
+      "categoryId": "127",
+      "days": [
+        "2026-12-15"
+      ],
+      "venue": "Manara International Conference Center",
+      "image": "assets/events/posters/9c3970a5-8930-4db5-ade1-b0e6b742b3f5.png.webp",
+      "when": "Tue, 15 Dec · 10:00",
+      "title": "Neo Gen Conference",
+      "price": "From EGP 2,500"
+    },
+    {
+      "id": "2178",
+      "categoryId": "135",
+      "days": [
+        "2026-12-16"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/e5cefca3-e76f-497c-ae8d-a4dcf7cb37bd.jpeg.webp",
+      "when": "Wed, 16 Dec · 20:00",
+      "title": "Let's Make it Personal: Taha Desouky",
+      "price": "From EGP 750"
+    },
+    {
+      "id": "2249",
+      "categoryId": "135",
+      "days": [
+        "2026-12-25"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/bf72af9e-1a4a-4951-b506-8fd1fb1f8213.png.webp",
+      "when": "Fri, 25 Dec · 20:00",
+      "title": "Let's Make it Personal: Taha Desouky",
+      "price": "From EGP 750"
+    },
+    {
+      "id": "2177",
+      "categoryId": "135",
+      "days": [
+        "2026-12-26"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/08adf2fe-8b4d-4b1f-bfce-46c2847a3274.png.webp",
+      "when": "Sat, 26 Dec · 20:00",
+      "title": "Let's Make it Personal: Taha Desouky",
+      "price": "From EGP 750"
+    },
+    {
+      "id": "2250",
+      "categoryId": "138",
+      "days": [
+        "2026-12-31"
+      ],
+      "venue": "30 June Stadium",
+      "image": "assets/events/posters/0fa13ac5-2795-48d4-a2bd-a70e41bf0079.jpeg.webp",
+      "when": "Thu, 31 Dec · 20:00",
+      "title": "X Concert",
+      "price": "From EGP 1,500"
+    },
+    {
+      "id": "2261",
+      "categoryId": "139",
+      "days": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "venue": "El Hanager Theatre",
+      "image": "assets/events/posters/26a7c418-466f-4a7f-8ba6-8b754a1ba49c.jpeg.webp",
+      "when": "From 10 Dec · 3 dates",
+      "title": "Law Benheb",
+      "price": "From EGP 100"
+    },
+    {
+      "id": "2231",
+      "categoryId": "20",
+      "days": [
+        "2026-12-07"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/a5931fa6-38a8-45e2-8322-3a972958a8f7.jpeg.webp",
+      "when": "Mon, 07 Dec · 20:00",
+      "title": "Violin & Piano Recital – Yasser El Serafi & Amir Awad",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2232",
+      "categoryId": "20",
+      "days": [
+        "2026-12-10"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/520bd795-d11e-4f6a-8f50-2569cc0df8c2.jpeg.webp",
+      "when": "Thu, 10 Dec · 20:00",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "price": "From EGP 210"
+    },
+    {
+      "id": "2233",
+      "categoryId": "20",
+      "days": [
+        "2026-12-11"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/77c9bcc4-c38b-4bad-8634-ab86a916e3da.jpeg.webp",
+      "when": "Fri, 11 Dec · 20:00",
+      "title": "Alexandria Opera House String Orchestra",
+      "price": "From EGP 100"
+    },
+    {
+      "id": "2234",
+      "categoryId": "20",
+      "days": [
+        "2026-12-17"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/5b465122-67a4-4a18-a428-628da4ad3490.png.webp",
+      "when": "Thu, 17 Dec · 20:00",
+      "title": "Nesma Abdel Aziz Ensemble",
+      "price": "From EGP 260"
+    },
+    {
+      "id": "2259",
+      "categoryId": "20",
+      "days": [
+        "2026-12-18"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/c368c4d5-d88e-41ec-8002-3b5f6ad97f48.jpeg.webp",
+      "when": "Fri, 18 Dec · 20:00",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "price": "From EGP 210"
+    },
+    {
+      "id": "2236",
+      "categoryId": "20",
+      "days": [
+        "2026-12-19"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/cec9c3db-3108-4a31-8309-27fa2afa99d7.jpeg.webp",
+      "when": "Sat, 19 Dec · 20:00",
+      "title": "David’s Heart Choir",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2237",
+      "categoryId": "20",
+      "days": [
+        "2026-12-20"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/4d8eff0c-8cd1-4238-8aba-6d9ef4eadf16.jpeg.webp",
+      "when": "Sun, 20 Dec · 20:00",
+      "title": "David’s Heart Choir",
+      "price": "From EGP 110"
+    },
+    {
+      "id": "2235",
+      "categoryId": "20",
+      "days": [
+        "2026-12-22"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/8ef05469-970a-4c7a-a944-dcd5fd1af7c3.jpeg.webp",
+      "when": "Tue, 22 Dec · 20:00",
+      "title": "Christmas Concert – Cairo Opera Company",
+      "price": "From EGP 100"
+    },
+    {
+      "id": "2238",
+      "categoryId": "20",
+      "days": [
+        "2026-12-24"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/3ce948a5-c145-4f23-8d35-ae00d2398da0.jpeg.webp",
+      "when": "Thu, 24 Dec · 20:00",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "price": "From EGP 210"
+    },
+    {
+      "id": "2239",
+      "categoryId": "20",
+      "days": [
+        "2026-12-27"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/2e1a3415-184b-4d32-a108-dfe454aae5a2.jpeg.webp",
+      "when": "Sun, 27 Dec · 20:00",
+      "title": "Alexandria Opera House String Orchestra",
+      "price": "From EGP 100"
+    },
+    {
+      "id": "2240",
+      "categoryId": "20",
+      "days": [
+        "2026-12-31"
+      ],
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/c88f57e2-d956-4d66-b675-615ffad5260e.jpeg.webp",
+      "when": "Thu, 31 Dec · 19:00",
+      "title": "Talents Development Center Concert",
+      "price": "From EGP 60"
+    },
+    {
+      "id": "2184",
+      "categoryId": "3",
+      "days": [
+        "2026-12-08"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/b1b2a359-88c2-4d81-8c62-7a85168a1cfd.png.webp",
+      "when": "Tue, 08 Dec · 20:00",
+      "title": "Omar Khairat Concert",
+      "price": "From EGP 1,750"
+    },
+    {
+      "id": "2241",
+      "categoryId": "3",
+      "days": [
+        "2026-12-09"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/4b8ed761-484b-4c15-b685-75b00c3f8f7a.png.webp",
+      "when": "Wed, 09 Dec · 20:00",
+      "title": "Omar Khairat Concert",
+      "price": "From EGP 1,750"
+    },
+    {
+      "id": "2186",
+      "categoryId": "3",
+      "days": [
+        "2026-12-10"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/a9260275-812a-4de1-88fa-bc98b288ae01.png.webp",
+      "when": "Thu, 10 Dec · 20:00",
+      "title": "National Arab Music Ensemble",
+      "price": "From EGP 310"
+    },
+    {
+      "id": "2204",
+      "categoryId": "3",
+      "days": [
+        "2026-12-10"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/d8023d27-6d3e-477c-930d-46764130ffc3.jpeg.webp",
+      "when": "Thu, 10 Dec · 20:00",
+      "title": "Blue Nile Orchestra – Samy Ibrahim",
+      "price": "From EGP 210"
+    },
+    {
+      "id": "2187",
+      "categoryId": "3",
+      "days": [
+        "2026-12-11"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/f8f0d927-6dff-455b-8e7c-8837ad3d967f.jpeg.webp",
+      "when": "Fri, 11 Dec · 20:00",
+      "title": "“100 Year of Singing” Concert Series - Ali El Haggar",
+      "price": "From EGP 960"
+    },
+    {
+      "id": "2205",
+      "categoryId": "3",
+      "days": [
+        "2026-12-11"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/b1ce45b2-a8cb-40f4-ae9b-944046673a6c.png.webp",
+      "when": "Fri, 11 Dec · 20:00",
+      "title": "Cairo Cafe - Ali Sharaf Concert",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2188",
+      "categoryId": "3",
+      "days": [
+        "2026-12-12"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/dc79d3d2-90d7-4d5c-a6db-3dd3a0e6785f.jpeg.webp",
+      "when": "Sat, 12 Dec · 20:00",
+      "title": "Cairo Symphony Orchestra",
+      "price": "From EGP 160"
+    },
+    {
+      "id": "2253",
+      "categoryId": "3",
+      "days": [
+        "2026-12-12"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/65a9b001-7438-4dfa-bf53-31a54cea8437.jpeg.webp",
+      "when": "Sat, 12 Dec · 20:00",
+      "title": "Talents Development Center Concert",
+      "price": "From EGP 85"
+    },
+    {
+      "id": "2189",
+      "categoryId": "3",
+      "days": [
+        "2026-12-14"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/bf3d7550-7462-4483-ab78-e620a3cd0adc.jpeg.webp",
+      "when": "Mon, 14 Dec · 20:00",
+      "title": "Christmas Concert - Cairo Opera Company - Cairo Opera Orchestra",
+      "price": "From EGP 180"
+    },
+    {
+      "id": "2190",
+      "categoryId": "3",
+      "days": [
+        "2026-12-15"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/9ee32742-5cde-4ecb-9046-33e91fb48e08.jpeg.webp",
+      "when": "Tue, 15 Dec · 20:00",
+      "title": "Oud House Concert - Naseer Shamma",
+      "price": "From EGP 420"
+    },
+    {
+      "id": "2206",
+      "categoryId": "3",
+      "days": [
+        "2026-12-16"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/34541e7b-a731-4277-8f95-4d34e08877c9.jpeg.webp",
+      "when": "Wed, 16 Dec · 20:00",
+      "title": "Oud House Concerts",
+      "price": "From EGP 410"
+    },
+    {
+      "id": "2191",
+      "categoryId": "3",
+      "days": [
+        "2026-12-17"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/cdd9920d-39b3-4146-aa68-558de07ce620.jpeg.webp",
+      "when": "Thu, 17 Dec · 20:00",
+      "title": "Cairo Steps (Egypt/ Germany)",
+      "price": "From EGP 420"
+    },
+    {
+      "id": "2192",
+      "categoryId": "3",
+      "days": [
+        "2026-12-18"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/3afa7ae5-4573-4ab7-8bf9-25ad7f636faa.jpeg.webp",
+      "when": "Fri, 18 Dec · 20:00",
+      "title": "Cairo Steps (Egypt/ Germany)",
+      "price": "From EGP 420"
+    },
+    {
+      "id": "2207",
+      "categoryId": "3",
+      "days": [
+        "2026-12-18"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/014cbb1e-1ed0-4e11-83b7-97125d6e65e7.png.webp",
+      "when": "Fri, 18 Dec · 20:00",
+      "title": "Amr Selim Ensemble",
+      "price": "From EGP 610"
+    },
+    {
+      "id": "2254",
+      "categoryId": "3",
+      "days": [
+        "2026-12-18"
+      ],
+      "venue": "Open Air Theatre",
+      "image": "assets/events/posters/28409650-6831-4828-bdc7-401a4adb9f61.png.webp",
+      "when": "Fri, 18 Dec · 20:00",
+      "title": "Glass Onion Band",
+      "price": "From EGP 510"
+    },
+    {
+      "id": "2193",
+      "categoryId": "3",
+      "days": [
+        "2026-12-19"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/6b64cde8-56db-4309-9200-9447fe585f88.jpeg.webp",
+      "when": "Sat, 19 Dec · 20:00",
+      "title": "Cairo Symphony Orchestra",
+      "price": "From EGP 130"
+    },
+    {
+      "id": "2208",
+      "categoryId": "3",
+      "days": [
+        "2026-12-22"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/4f2b0997-3405-4ef3-be61-7e56f929cd76.png.webp",
+      "when": "Tue, 22 Dec · 20:00",
+      "title": "Christmas Concert- Gala El Hadidi",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2194",
+      "categoryId": "3",
+      "days": [
+        "2026-12-24"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/778c3721-54aa-47b7-be6f-2582b3aaf337.jpeg.webp",
+      "when": "Thu, 24 Dec · 20:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2195",
+      "categoryId": "3",
+      "days": [
+        "2026-12-25"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/b9d23117-c8b9-4548-9796-d2e0da9b10e4.jpeg.webp",
+      "when": "Fri, 25 Dec · 20:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2196",
+      "categoryId": "3",
+      "days": [
+        "2026-12-26"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/195c3caf-8041-4d62-bc74-1f16605bb8bd.jpeg.webp",
+      "when": "Sat, 26 Dec · 20:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2209",
+      "categoryId": "3",
+      "days": [
+        "2026-12-26"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/dd35ea12-777a-47eb-a3fd-2d0ba84274d6.jpeg.webp",
+      "when": "Sat, 26 Dec · 20:00",
+      "title": "Mozaiek Ensemble - Mireille Bittar",
+      "price": "From EGP 310"
+    },
+    {
+      "id": "2197",
+      "categoryId": "3",
+      "days": [
+        "2026-12-27"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/86062d6b-443f-437c-8460-aa5994d1f679.jpeg.webp",
+      "when": "Sun, 27 Dec · 20:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2247",
+      "categoryId": "3",
+      "days": [
+        "2026-12-27"
+      ],
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/838e5deb-f32d-4e0b-90e8-bc38433fc59d.jpeg.webp",
+      "when": "Sun, 27 Dec · 20:00",
+      "title": "Talents Development Center Concert",
+      "price": "From EGP 85"
+    },
+    {
+      "id": "2198",
+      "categoryId": "3",
+      "days": [
+        "2026-12-28"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/efad66d5-60c4-43a3-84da-6f2c39fdd755.jpeg.webp",
+      "when": "Mon, 28 Dec · 20:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2199",
+      "categoryId": "3",
+      "days": [
+        "2026-12-29"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/d058ab83-4b32-4fd9-bab9-2aa3384a0172.jpeg.webp",
+      "when": "Tue, 29 Dec · 11:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company",
+      "price": "From EGP 160"
+    },
+    {
+      "id": "2200",
+      "categoryId": "3",
+      "days": [
+        "2026-12-29"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/6fa82e4f-1232-470a-a047-6b3c6ee31809.jpeg.webp",
+      "when": "Tue, 29 Dec · 20:00",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "price": "From EGP 360"
+    },
+    {
+      "id": "2201",
+      "categoryId": "3",
+      "days": [
+        "2026-12-30"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/e3dc731a-e375-4f18-93a6-36ccac607544.jpeg.webp",
+      "when": "Wed, 30 Dec · 20:00",
+      "title": "Conservatoire Symphony Orchestra",
+      "price": "From EGP 130"
+    },
+    {
+      "id": "2202",
+      "categoryId": "3",
+      "days": [
+        "2026-12-31"
+      ],
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/8597e787-495c-47f8-8af4-899a75c16a52.jpeg.webp",
+      "when": "Thu, 31 Dec · 20:00",
+      "title": "Cairo Symphony Orchestra (New Year’s Concert)",
+      "price": "From EGP 310"
+    },
+    {
+      "id": "2228",
+      "categoryId": "6",
+      "days": [
+        "2026-12-11"
+      ],
+      "venue": "Damanhour Theatre",
+      "image": "assets/events/posters/e4187e00-d091-425c-b9b3-e3b56a5d6927.jpeg.webp",
+      "when": "Fri, 11 Dec · 20:00",
+      "title": "Ahmed El Ryani Concert",
+      "price": "From EGP 85"
+    },
+    {
+      "id": "2229",
+      "categoryId": "6",
+      "days": [
+        "2026-12-25"
+      ],
+      "venue": "Damanhour Theatre",
+      "image": "assets/events/posters/1836d172-5670-47df-9aed-1249c83fd0a3.jpeg.webp",
+      "when": "Fri, 25 Dec · 20:00",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "price": "From EGP 60"
+    },
+    {
+      "id": "2230",
+      "categoryId": "6",
+      "days": [
+        "2026-12-28"
+      ],
+      "venue": "Damanhour Theatre",
+      "image": "assets/events/posters/f9b2b59d-8d46-4bd5-a94d-2bdd9e3ce53e.jpeg.webp",
+      "when": "Mon, 28 Dec · 19:00",
+      "title": "Talents Development Center Concert",
+      "price": "From EGP 60"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "2177",
+      "title": "Let's Make it Personal: Taha Desouky",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/08adf2fe-8b4d-4b1f-bfce-46c2847a3274.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 26 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Let%27s+Make+it+Personal%3A+Taha+Desouky&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261226T200000%2F20261226T210000"
+        }
+      ],
+      "price": "From EGP 750",
+      "categoryId": "135",
+      "ticketPriceImage": "/assets/events/prices/489fbffa8fe2.png",
+      "termsOfEntry": {
+        "en": [
+          "Filming the show is not allowed",
+          "Children under 7 are not permitted"
+        ],
+        "ar": [
+          "اعلان هام: سيتم تصوير العرض وتسجيله بالفيديو من قبل الجهة المنظمة، كما يمكن ظهور الجمهور ضمن الصور ومقاطع الفيديو الملتقطة خلال العرض",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات"
+        ]
+      }
+    },
+    {
+      "id": "2178",
+      "title": "Let's Make it Personal: Taha Desouky",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/e5cefca3-e76f-497c-ae8d-a4dcf7cb37bd.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Wed, 16 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Let%27s+Make+it+Personal%3A+Taha+Desouky&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261216T200000%2F20261216T210000"
+        }
+      ],
+      "price": "From EGP 750",
+      "categoryId": "135",
+      "ticketPriceImage": "/assets/events/prices/10b41ef34d85.png",
+      "termsOfEntry": {
+        "en": [
+          "Filming the show is not allowed",
+          "Children under 7 are not permitted"
+        ],
+        "ar": [
+          "اعلان هام: سيتم تصوير العرض وتسجيله بالفيديو من قبل الجهة المنظمة، كما يمكن ظهور الجمهور ضمن الصور ومقاطع الفيديو الملتقطة خلال العرض",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات"
+        ]
+      }
+    },
+    {
+      "id": "2179",
+      "title": "Neo Gen Conference",
+      "venue": "Manara International Conference Center",
+      "image": "assets/events/posters/9c3970a5-8930-4db5-ade1-b0e6b742b3f5.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Manara+International+Conference+Center%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 15 December 2026 · 10:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neo+Gen+Conference&location=Manara+International+Conference+Center&ctz=Africa%2FCairo&dates=20261215T100000%2F20261215T200000"
+        }
+      ],
+      "price": "From EGP 2,500",
+      "categoryId": "127",
+      "ticketPriceImage": "/assets/events/prices/261a4973f69f.png",
+      "termsOfEntry": {
+        "en": [
+          "The conference takes place on 15 December 2026 from 10:00 AM to 8:00 PM at Al Manara International Conferences Center.",
+          "Ticket holders must present a valid ticket at entry and comply with the business formal dress code.",
+          "Parking is not complimentary for any ticket category.",
+          "The organizer reserves the right to amend the program, access conditions, or venue procedures when necessary."
+        ],
+        "ar": [
+          "يقام المؤتمر يوم ١٥ ديسمبر ٢٠٢٦ من الساعة ١٠ صباحًا حتى ٨ مساءً في مركز المنارة للمؤتمرات الدولية",
+          "يجب على حاملي التذاكر إبراز تذكرة سارية عند الدخول والالتزام بقواعد الزي الرسمي للأعمال",
+          "تشمل تذاكر ترابيزة مميزة للشركات حجز مقاعد لـ ٦ أشخاص، بالإضافة إلى إمكانية وضع شعار الشركة على الطاولة",
+          "بينما تشمل ترابيزة رجال الأعمال حجز مقاعد لـ ٦ أشخاص بدون جراج مجاني",
+          "يتوفر موقف سيارات مجاني فقط لحاملي تذاكر كبار الشخصيات وضيوف الترابيزة الذهبية فقط",
+          "يحتفظ المنظم بالحق في تعديل البرنامج أو شروط الدخول أو إجراءات المكان عند الضرورة"
+        ]
+      }
+    },
+    {
+      "id": "2184",
+      "title": "Omar Khairat Concert",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/b1b2a359-88c2-4d81-8c62-7a85168a1cfd.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 08 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Omar+Khairat+Concert&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261208T200000%2F20261208T230000"
+        }
+      ],
+      "price": "From EGP 1,750",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/351ae27b53bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased through any source other than its official channels.",
+          "Doors open one hour before the concert.",
+          "Please observe the formal dress code required at the Cairo Opera House Main Hall. A full suit, jacket, and tie are required.",
+          "You must sit in the seat you reserved and for which your ticket was issued.",
+          "Children under 7 years old are not permitted.",
+          "Photography is prohibited.",
+          "Tickets are non-refundable and cannot be exchanged.",
+          "The auditorium doors will close. Entry will not be permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2186",
+      "title": "National Arab Music Ensemble",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/a9260275-812a-4de1-88fa-bc98b288ae01.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 10 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=National+Arab+Music+Ensemble&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261210T200000%2F20261210T230000"
+        }
+      ],
+      "price": "From EGP 310",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/39e9d5f4034f.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2187",
+      "title": "“100 Year of Singing” Concert Series - Ali El Haggar",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/f8f0d927-6dff-455b-8e7c-8837ad3d967f.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 11 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9C100+Year+of+Singing%E2%80%9D+Concert+Series+-+Ali+El+Haggar&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T230000"
+        }
+      ],
+      "price": "From EGP 960",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/5e0a31926c8c.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2188",
+      "title": "Cairo Symphony Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/dc79d3d2-90d7-4d5c-a6db-3dd3a0e6785f.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 12 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cairo+Symphony+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261212T200000%2F20261212T230000"
+        }
+      ],
+      "price": "From EGP 160",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/12869849894f.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2189",
+      "title": "Christmas Concert - Cairo Opera Company - Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/bf3d7550-7462-4483-ab78-e620a3cd0adc.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Mon, 14 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Concert+-+Cairo+Opera+Company+-+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261214T200000%2F20261214T230000"
+        }
+      ],
+      "price": "From EGP 180",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/1b45183d3a5b.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2190",
+      "title": "Oud House Concert - Naseer Shamma",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/9ee32742-5cde-4ecb-9046-33e91fb48e08.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 15 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Oud+House+Concert+-+Naseer+Shamma&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261215T200000%2F20261215T230000"
+        }
+      ],
+      "price": "From EGP 420",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/7849327561e5.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2191",
+      "title": "Cairo Steps (Egypt/ Germany)",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/cdd9920d-39b3-4146-aa68-558de07ce620.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 17 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cairo+Steps+%28Egypt%2F+Germany%29&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261217T200000%2F20261217T230000"
+        }
+      ],
+      "price": "From EGP 420",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/7849327561e5.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2192",
+      "title": "Cairo Steps (Egypt/ Germany)",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/3afa7ae5-4573-4ab7-8bf9-25ad7f636faa.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 18 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cairo+Steps+%28Egypt%2F+Germany%29&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261218T200000%2F20261218T230000"
+        }
+      ],
+      "price": "From EGP 420",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/7849327561e5.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2193",
+      "title": "Cairo Symphony Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/6b64cde8-56db-4309-9200-9447fe585f88.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 19 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cairo+Symphony+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261219T200000%2F20261219T230000"
+        }
+      ],
+      "price": "From EGP 130",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/3c8d2d9a3077.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2194",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/778c3721-54aa-47b7-be6f-2582b3aaf337.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 24 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company%2C+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261224T200000%2F20261224T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/8d26dfb475bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2195",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/b9d23117-c8b9-4548-9796-d2e0da9b10e4.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 25 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company%2C+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261225T200000%2F20261225T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/8d26dfb475bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2196",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/195c3caf-8041-4d62-bc74-1f16605bb8bd.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 26 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company%2C+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261226T200000%2F20261226T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/8d26dfb475bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2197",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/86062d6b-443f-437c-8460-aa5994d1f679.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 27 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company%2C+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261227T200000%2F20261227T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/8d26dfb475bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2198",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/efad66d5-60c4-43a3-84da-6f2c39fdd755.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Mon, 28 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company%2C+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261228T200000%2F20261228T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/8d26dfb475bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2199",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/d058ab83-4b32-4fd9-bab9-2aa3384a0172.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 29 December 2026 · 11:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261229T110000%2F20261229T140000"
+        }
+      ],
+      "price": "From EGP 160",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/79be2b95e1f9.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2200",
+      "title": "“The Nutcracker” Ballet - Cairo Opera Ballet Company, Cairo Opera Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/6fa82e4f-1232-470a-a047-6b3c6ee31809.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 29 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%E2%80%9CThe+Nutcracker%E2%80%9D+Ballet+-+Cairo+Opera+Ballet+Company%2C+Cairo+Opera+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261229T200000%2F20261229T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/8d26dfb475bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2201",
+      "title": "Conservatoire Symphony Orchestra",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/e3dc731a-e375-4f18-93a6-36ccac607544.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Wed, 30 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Conservatoire+Symphony+Orchestra&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261230T200000%2F20261230T230000"
+        }
+      ],
+      "price": "From EGP 130",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/3c8d2d9a3077.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2202",
+      "title": "Cairo Symphony Orchestra (New Year’s Concert)",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/8597e787-495c-47f8-8af4-899a75c16a52.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 31 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cairo+Symphony+Orchestra+%28New+Year%E2%80%99s+Concert%29&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261231T200000%2F20261231T230000"
+        }
+      ],
+      "price": "From EGP 310",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/05a342edf7ac.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2204",
+      "title": "Blue Nile Orchestra – Samy Ibrahim",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/d8023d27-6d3e-477c-930d-46764130ffc3.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 10 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Blue+Nile+Orchestra+%E2%80%93+Samy+Ibrahim&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261210T200000%2F20261210T230000"
+        }
+      ],
+      "price": "From EGP 210",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/91fc3b012899.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2205",
+      "title": "Cairo Cafe - Ali Sharaf Concert",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/b1ce45b2-a8cb-40f4-ae9b-944046673a6c.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 11 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cairo+Cafe+-+Ali+Sharaf+Concert&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/e8a276a2a007.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2206",
+      "title": "Oud House Concerts",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/34541e7b-a731-4277-8f95-4d34e08877c9.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Wed, 16 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Oud+House+Concerts&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261216T200000%2F20261216T230000"
+        }
+      ],
+      "price": "From EGP 410",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/95fd3e596266.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2207",
+      "title": "Amr Selim Ensemble",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/014cbb1e-1ed0-4e11-83b7-97125d6e65e7.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 18 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Amr+Selim+Ensemble&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261218T200000%2F20261218T230000"
+        }
+      ],
+      "price": "From EGP 610",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/27ac540f299b.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2208",
+      "title": "Christmas Concert- Gala El Hadidi",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/4f2b0997-3405-4ef3-be61-7e56f929cd76.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 22 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Concert-+Gala+El+Hadidi&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261222T200000%2F20261222T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/e8a276a2a007.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2209",
+      "title": "Mozaiek Ensemble - Mireille Bittar",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/dd35ea12-777a-47eb-a3fd-2d0ba84274d6.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 26 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mozaiek+Ensemble+-+Mireille+Bittar&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261226T200000%2F20261226T230000"
+        }
+      ],
+      "price": "From EGP 310",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/259dc7bcfae1.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2213",
+      "title": "Wahabiat",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/38980b45-9214-4ba3-9691-a74114626299.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 11 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wahabiat&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T230000"
+        }
+      ],
+      "price": "From EGP 310",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/3aada1837779.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2214",
+      "title": "Saeed Osman & Shomou Ensemble",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/96b952ac-5e16-42f5-90a0-82b2d94bc78a.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 18 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Saeed+Osman+%26+Shomou+Ensemble&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261218T200000%2F20261218T230000"
+        }
+      ],
+      "price": "From EGP 210",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/48a5deff81e2.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2215",
+      "title": "Talents Development Center Concert",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/5b66bc9d-96fb-4873-9d74-bfb6baf06878.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 20 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Talents+Development+Center+Concert&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261220T200000%2F20261220T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/7e56ed7d910d.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2216",
+      "title": "El Hefny Center – Special Needs Department",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/9ca79515-44fb-4fea-b870-19106e86ac87.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 25 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=El+Hefny+Center+%E2%80%93+Special+Needs+Department&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261225T200000%2F20261225T230000"
+        }
+      ],
+      "price": "From EGP 160",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/803888c6b21a.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2217",
+      "title": "Heritage Arab Music Ensemble",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/d4982d24-9957-4e96-9995-a1c1f28f6e6b.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 27 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Heritage+Arab+Music+Ensemble&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261227T200000%2F20261227T230000"
+        }
+      ],
+      "price": "From EGP 310",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/3aada1837779.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2218",
+      "title": "Kulthumiat",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/00629551-b6de-41db-b99c-d72b7b4bd169.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 31 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kulthumiat&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261231T200000%2F20261231T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/12850cf3f931.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2221",
+      "title": "Heritage Arab Music Ensemble",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/3d6901e2-3b2f-49ec-adee-6ddb382c0fbc.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 13 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Heritage+Arab+Music+Ensemble&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261213T200000%2F20261213T230000"
+        }
+      ],
+      "price": "From EGP 185",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/cd77b48d2f26.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2222",
+      "title": "\"She\" performance -Forsan El Sharq Heritage Company",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/66a47fbf-e4f7-4e0d-a5f6-1df0f1cf06c5.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Wed, 16 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%22She%22+performance+-Forsan+El+Sharq+Heritage+Company&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261216T200000%2F20261216T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/9195c7296cf6.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2223",
+      "title": "\"She\" performance -Forsan El Sharq Heritage Company",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/499e973c-81b6-4254-b5ae-1940f51611f9.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 17 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%22She%22+performance+-Forsan+El+Sharq+Heritage+Company&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261217T200000%2F20261217T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/9195c7296cf6.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2224",
+      "title": "Oud House Concerts",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/ca8cba32-ca5b-47ee-a874-e1b3c3bf7f8c.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 18 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Oud+House+Concerts&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261218T200000%2F20261218T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/98dfa6fc9552.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2225",
+      "title": "Neveen Allouba & Friends - Christmas Concert",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/0d95e6ff-aa88-4611-b412-22f7de197bac.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Wed, 23 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neveen+Allouba+%26+Friends+-+Christmas+Concert&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261223T200000%2F20261223T230000"
+        }
+      ],
+      "price": "From EGP 310",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/09b48b563aa4.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2226",
+      "title": "Abdel Halim Nowera Ensemble for Arab Music",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/868ecd9b-33ba-4b6b-83a1-e9206aef0da2.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 24 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Abdel+Halim+Nowera+Ensemble+for+Arab+Music&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261224T200000%2F20261224T230000"
+        }
+      ],
+      "price": "From EGP 185",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/cd77b48d2f26.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2227",
+      "title": "Hos Erouf Choir - Christmas Concert",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/c463627c-2b36-4746-af28-5cd671f29532.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 25 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Hos+Erouf+Choir+-+Christmas+Concert&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261225T200000%2F20261225T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/9195c7296cf6.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2228",
+      "title": "Ahmed El Ryani Concert",
+      "venue": "Damanhour Theatre",
+      "image": "assets/events/posters/e4187e00-d091-425c-b9b3-e3b56a5d6927.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Damanhour+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 11 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahmed+El+Ryani+Concert&location=Damanhour+Theatre&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T230000"
+        }
+      ],
+      "price": "From EGP 85",
+      "categoryId": "6",
+      "ticketPriceImage": "/assets/events/prices/6fa5e8233475.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2229",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "venue": "Damanhour Theatre",
+      "image": "assets/events/posters/1836d172-5670-47df-9aed-1249c83fd0a3.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Damanhour+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 25 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alexandria+Opera+Ensemble+for+Music+%26+Arab+Singing&location=Damanhour+Theatre&ctz=Africa%2FCairo&dates=20261225T200000%2F20261225T230000"
+        }
+      ],
+      "price": "From EGP 60",
+      "categoryId": "6",
+      "ticketPriceImage": "/assets/events/prices/16ad42de1f56.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2230",
+      "title": "Talents Development Center Concert",
+      "venue": "Damanhour Theatre",
+      "image": "assets/events/posters/f9b2b59d-8d46-4bd5-a94d-2bdd9e3ce53e.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Damanhour+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Mon, 28 December 2026 · 19:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Talents+Development+Center+Concert&location=Damanhour+Theatre&ctz=Africa%2FCairo&dates=20261228T190000%2F20261228T220000"
+        }
+      ],
+      "price": "From EGP 60",
+      "categoryId": "6",
+      "ticketPriceImage": "/assets/events/prices/16ad42de1f56.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2231",
+      "title": "Violin & Piano Recital – Yasser El Serafi & Amir Awad",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/a5931fa6-38a8-45e2-8322-3a972958a8f7.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Mon, 07 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Violin+%26+Piano+Recital+%E2%80%93+Yasser+El+Serafi+%26+Amir+Awad&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261207T200000%2F20261207T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/372a673025eb.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2232",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/520bd795-d11e-4f6a-8f50-2569cc0df8c2.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 10 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alexandria+Opera+Ensemble+for+Music+%26+Arab+Singing&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261210T200000%2F20261210T230000"
+        }
+      ],
+      "price": "From EGP 210",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/c65172f30a63.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2233",
+      "title": "Alexandria Opera House String Orchestra",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/77c9bcc4-c38b-4bad-8634-ab86a916e3da.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 11 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alexandria+Opera+House+String+Orchestra&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T230000"
+        }
+      ],
+      "price": "From EGP 100",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/5e4239794d64.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2234",
+      "title": "Nesma Abdel Aziz Ensemble",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/5b465122-67a4-4a18-a428-628da4ad3490.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 17 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nesma+Abdel+Aziz+Ensemble&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261217T200000%2F20261217T230000"
+        }
+      ],
+      "price": "From EGP 260",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/dee71353c9aa.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2235",
+      "title": "Christmas Concert – Cairo Opera Company",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/8ef05469-970a-4c7a-a944-dcd5fd1af7c3.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Tue, 22 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Christmas+Concert+%E2%80%93+Cairo+Opera+Company&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261222T200000%2F20261222T230000"
+        }
+      ],
+      "price": "From EGP 100",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/c2ac424a11b3.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2236",
+      "title": "David’s Heart Choir",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/cec9c3db-3108-4a31-8309-27fa2afa99d7.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 19 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=David%E2%80%99s+Heart+Choir&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261219T200000%2F20261219T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/372a673025eb.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2237",
+      "title": "David’s Heart Choir",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/4d8eff0c-8cd1-4238-8aba-6d9ef4eadf16.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 20 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=David%E2%80%99s+Heart+Choir&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261220T200000%2F20261220T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/372a673025eb.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2238",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/3ce948a5-c145-4f23-8d35-ae00d2398da0.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 24 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alexandria+Opera+Ensemble+for+Music+%26+Arab+Singing&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261224T200000%2F20261224T230000"
+        }
+      ],
+      "price": "From EGP 210",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/c65172f30a63.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2239",
+      "title": "Alexandria Opera House String Orchestra",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/2e1a3415-184b-4d32-a108-dfe454aae5a2.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 27 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alexandria+Opera+House+String+Orchestra&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261227T200000%2F20261227T230000"
+        }
+      ],
+      "price": "From EGP 100",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/5e4239794d64.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2240",
+      "title": "Talents Development Center Concert",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/c88f57e2-d956-4d66-b675-615ffad5260e.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 31 December 2026 · 19:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Talents+Development+Center+Concert&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261231T190000%2F20261231T220000"
+        }
+      ],
+      "price": "From EGP 60",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/c0fc5f6ba4f7.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2241",
+      "title": "Omar Khairat Concert",
+      "venue": "Cairo Opera House · Main Hall",
+      "image": "assets/events/posters/4b8ed761-484b-4c15-b685-75b00c3f8f7a.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cairo+Opera+House+%C2%B7+Main+Hall%2C+Egypt",
+      "performances": [
+        {
+          "label": "Wed, 09 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Omar+Khairat+Concert&location=Cairo+Opera+House+%C2%B7+Main+Hall&ctz=Africa%2FCairo&dates=20261209T200000%2F20261209T230000"
+        }
+      ],
+      "price": "From EGP 1,750",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/351ae27b53bf.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased through any source other than its official channels.",
+          "Doors open one hour before the concert.",
+          "Please observe the formal dress code required at the Cairo Opera House Main Hall. A full suit, jacket, and tie are required.",
+          "You must sit in the seat you reserved and for which your ticket was issued.",
+          "Children under 7 years old are not permitted.",
+          "Photography is prohibited.",
+          "Tickets are non-refundable and cannot be exchanged.",
+          "The auditorium doors will close. Entry will not be permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2247",
+      "title": "Talents Development Center Concert",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/838e5deb-f32d-4e0b-90e8-bc38433fc59d.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sun, 27 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Talents+Development+Center+Concert&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261227T200000%2F20261227T230000"
+        }
+      ],
+      "price": "From EGP 85",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/86fcfa7f2354.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2249",
+      "title": "Let's Make it Personal: Taha Desouky",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/bf72af9e-1a4a-4951-b506-8fd1fb1f8213.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 25 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Let%27s+Make+it+Personal%3A+Taha+Desouky&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261225T200000%2F20261225T210000"
+        }
+      ],
+      "price": "From EGP 750",
+      "categoryId": "135",
+      "ticketPriceImage": "/assets/events/prices/489fbffa8fe2.png",
+      "termsOfEntry": {
+        "en": [
+          "Filming the show is not allowed",
+          "Children under 7 are not permitted"
+        ],
+        "ar": [
+          "اعلان هام: سيتم تصوير العرض وتسجيله بالفيديو من قبل الجهة المنظمة، كما يمكن ظهور الجمهور ضمن الصور ومقاطع الفيديو الملتقطة خلال العرض",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات"
+        ]
+      }
+    },
+    {
+      "id": "2250",
+      "title": "X Concert",
+      "venue": "30 June Stadium",
+      "image": "assets/events/posters/0fa13ac5-2795-48d4-a2bd-a70e41bf0079.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=30+June+Stadium%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 31 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=X+Concert&location=30+June+Stadium&ctz=Africa%2FCairo&dates=20261231T200000%2F20261231T235900"
+        }
+      ],
+      "price": "From EGP 1,500",
+      "categoryId": "138",
+      "ticketPriceImage": "/assets/events/prices/d24d9371e8b3.png",
+      "termsOfEntry": {
+        "en": [
+          "No Refund or Exchange.",
+          "Outside food and beverages are not allowed.",
+          "Professional cameras and recording equipment are prohibited without prior authorization.",
+          "Please arrive early to avoid entry delays.",
+          "Re-entry is not allowed."
+        ],
+        "ar": [
+          "لا يُسمح باسترداد قيمة التذاكر أو استبدالها",
+          "يُمنع إدخال الأطعمة والمشروبات من خارج المكان",
+          "منع استخدام الكاميرات الاحترافية ومعدات التسجيل دون الحصول على تصريح مسبق",
+          "يُرجى الحضور مبكرًا لتجنب التأخير عند الدخول",
+          "لا يُسمح بإعادة الدخول بعد مغادرة المكان"
+        ]
+      }
+    },
+    {
+      "id": "2253",
+      "title": "Talents Development Center Concert",
+      "venue": "Small Theatre",
+      "image": "assets/events/posters/65a9b001-7438-4dfa-bf53-31a54cea8437.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Small+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Sat, 12 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Talents+Development+Center+Concert&location=Small+Theatre&ctz=Africa%2FCairo&dates=20261212T200000%2F20261212T230000"
+        }
+      ],
+      "price": "From EGP 85",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/86fcfa7f2354.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2254",
+      "title": "Glass Onion Band",
+      "venue": "Open Air Theatre",
+      "image": "assets/events/posters/28409650-6831-4828-bdc7-401a4adb9f61.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Open+Air+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 18 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Glass+Onion+Band&location=Open+Air+Theatre&ctz=Africa%2FCairo&dates=20261218T200000%2F20261218T230000"
+        }
+      ],
+      "price": "From EGP 510",
+      "categoryId": "3",
+      "ticketPriceImage": "/assets/events/prices/41f4f91d578b.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2255",
+      "title": "Zay El Hawa Ensemble",
+      "venue": "Arabic Music Institute",
+      "image": "assets/events/posters/c8aa272f-241a-421e-8629-69b6c79a7a08.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Arabic+Music+Institute%2C+Egypt",
+      "performances": [
+        {
+          "label": "Thu, 10 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Zay+El+Hawa+Ensemble&location=Arabic+Music+Institute&ctz=Africa%2FCairo&dates=20261210T200000%2F20261210T230000"
+        }
+      ],
+      "price": "From EGP 360",
+      "categoryId": "11",
+      "ticketPriceImage": "/assets/events/prices/12850cf3f931.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2257",
+      "title": "Emaa El Samaa Concert - Samaa Ibrahim",
+      "venue": "Gomhouria Theatre",
+      "image": "assets/events/posters/8f1d7fe8-f7f8-4695-9f20-448d84f6c5db.png.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gomhouria+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 11 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Emaa+El+Samaa+Concert+-+Samaa+Ibrahim&location=Gomhouria+Theatre&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T230000"
+        }
+      ],
+      "price": "From EGP 110",
+      "categoryId": "10",
+      "ticketPriceImage": "/assets/events/prices/4c9eb8185691.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2259",
+      "title": "Alexandria Opera Ensemble for Music & Arab Singing",
+      "venue": "Alexandria Sayed Darwish Theatre",
+      "image": "assets/events/posters/c368c4d5-d88e-41ec-8002-3b5f6ad97f48.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria+Sayed+Darwish+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "label": "Fri, 18 December 2026 · 20:00",
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Alexandria+Opera+Ensemble+for+Music+%26+Arab+Singing&location=Alexandria+Sayed+Darwish+Theatre&ctz=Africa%2FCairo&dates=20261218T200000%2F20261218T230000"
+        }
+      ],
+      "price": "From EGP 210",
+      "categoryId": "20",
+      "ticketPriceImage": "/assets/events/prices/c65172f30a63.png",
+      "termsOfEntry": {
+        "en": [
+          "The Cairo Opera House is not responsible for tickets purchased from any source other than its official channels.",
+          "Doors open one hour before the performance.",
+          "For the Main Hall, please observe the formal dress code required by the Cairo Opera House. A full suit, jacket, and tie are required.",
+          "You may only sit in the seat you reserved and for which you received a ticket.",
+          "Children under 7 are not permitted.",
+          "Photography is prohibited.",
+          "Tickets cannot be refunded or exchanged.",
+          "The auditorium doors close, and entry is not permitted until the intermission."
+        ],
+        "ar": [
+          "دار الأوبرا المصرية غير مسؤولة عن التذاكر التى يتم شرائها عن طريق اي مصادر اخرى غير ذلك",
+          "تفتح الابواب قبل ميعاد الحفل بساعة",
+          "عند دخول المسرح الكبير برجاء الالتزام بالزي الرسمي اللائق بدار الاوبرا المصريه ويلزم ارتداء البدلة كامله جاكيت كرافتة",
+          "غير مسموح بالجلوس الا فى المقعد الذى تم حجزه واستلام تذكرته",
+          "ممنوع دخول الاطفال الاقل من 7 سنوات",
+          "ممنوع التصوير",
+          "لا يوجد استرجاع او استبدال التذاكر",
+          "يتم غلق أبواب قاعة العرض و غير مسموح بالدخول نهائيا إلا بعد الإستراحة"
+        ]
+      }
+    },
+    {
+      "id": "2261",
+      "title": "Law Benheb",
+      "venue": "El Hanager Theatre",
+      "image": "assets/events/posters/26a7c418-466f-4a7f-8ba6-8b754a1ba49c.jpeg.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=El+Hanager+Theatre%2C+Egypt",
+      "performances": [
+        {
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Law+Benheb&location=El+Hanager+Theatre&ctz=Africa%2FCairo&dates=20261210T200000%2F20261210T220000",
+          "label": "Thu, 10 December 2026 · 20:00"
+        },
+        {
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Law+Benheb&location=El+Hanager+Theatre&ctz=Africa%2FCairo&dates=20261211T200000%2F20261211T220000",
+          "label": "Fri, 11 December 2026 · 20:00"
+        },
+        {
+          "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Law+Benheb&location=El+Hanager+Theatre&ctz=Africa%2FCairo&dates=20261212T200000%2F20261212T220000",
+          "label": "Sat, 12 December 2026 · 20:00"
+        }
+      ],
+      "price": "From EGP 100",
+      "categoryId": "139",
+      "termsOfEntry": {
+        "en": [
+          "Doors close strictly once the show begins; late entry is not permitted.",
+          "Mobile phones and photography/video recording are strictly prohibited during the performance.",
+          "Food and beverages are strictly prohibited inside the theater, except for bottled water.",
+          "Mobile phones and photography/video recording are strictly prohibited during the performance.",
+          "Food and beverages are strictly prohibited inside the theater, except for bottled water."
+        ],
+        "ar": [
+          "تغلق الأبواب فور بدء العرض ولا يسمح بالدخول أثناء العرض",
+          "غير مسموح باستخدام الموبايل اثناء العرض او التصوير نهائيا",
+          "غير مسموح المأكولات او المشروبات داخل المسرح نهائيا باستثناء زجاجة المياه"
+        ]
+      },
+      "ticketPriceImage": "/assets/events/prices/202a445ba22c.png"
+    }
+  ]
+}

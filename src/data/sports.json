@@ -1,0 +1,715 @@
+{
+  "fixtures": [
+    {
+      "id": 1,
+      "home": "NBE Club",
+      "away": "El Gouna FC",
+      "stadium": "Suez Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-08T17:00:00+02:00",
+      "time": "8 Dec · 17:00",
+      "homeLogo": "assets/clubs/50527.webp",
+      "awayLogo": "assets/clubs/8308.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suez%20Stadium%2C%20Suez%2C%20Egypt",
+      "stadiumLabel": "Suez Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 2,
+      "home": "Tala'ea El Gaish SC",
+      "away": "Wadi Degla",
+      "stadium": "Gehaz El Reyada Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-08T17:00:00+02:00",
+      "time": "8 Dec · 17:00",
+      "homeLogo": "assets/clubs/8306.webp",
+      "awayLogo": "assets/clubs/8311.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gehaz%20El%20Reyada%20Stadium%2C%20Cairo%2C%20Egypt",
+      "stadiumLabel": "Gehaz El Reyada Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 3,
+      "home": "Alithad Alexandria",
+      "away": "El Sharkia Enppi",
+      "stadium": "Alexandria Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-08T20:00:00+02:00",
+      "time": "8 Dec · 20:00",
+      "homeLogo": "assets/clubs/8312.webp",
+      "awayLogo": "assets/clubs/8300.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria%20Stadium%2C%20Alexandria%2C%20Egypt",
+      "stadiumLabel": "Alexandria Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 4,
+      "home": "Ceramica Cleopatra FC",
+      "away": "Arab Contractors Sporting Club",
+      "stadium": "Borg El Arab Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-08T20:00:00+02:00",
+      "time": "8 Dec · 20:00",
+      "homeLogo": "assets/clubs/50882.webp",
+      "awayLogo": "assets/clubs/8310.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Borg%20El%20Arab%20Stadium%2C%20Borg%20El%20Arab%2C%20Egypt",
+      "stadiumLabel": "Borg El Arab Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 5,
+      "home": "Modern Sport Club",
+      "away": "Canal SC",
+      "stadium": "Al Salam Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-09T20:00:00+02:00",
+      "time": "9 Dec · 20:00",
+      "homeLogo": "assets/clubs/50877.webp",
+      "awayLogo": "assets/clubs/12252.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Salam%20Stadium%2C%20Cairo%2C%20Egypt",
+      "stadiumLabel": "Al Salam Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 6,
+      "home": "Zamalek SC",
+      "away": "Al-Masry SC",
+      "stadium": "Borg El Arab Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-09T20:00:00+02:00",
+      "time": "9 Dec · 20:00",
+      "homeLogo": "assets/clubs/8201.webp",
+      "awayLogo": "assets/clubs/8303.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Borg%20El%20Arab%20Stadium%2C%20Borg%20El%20Arab%2C%20Egypt",
+      "stadiumLabel": "Borg El Arab Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 7,
+      "home": "Suez Petrojet",
+      "away": "Pyramids FC",
+      "stadium": "Suez Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-10T17:00:00+02:00",
+      "time": "10 Dec · 17:00",
+      "homeLogo": "assets/clubs/8302.webp",
+      "awayLogo": "assets/clubs/22143.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suez%20Stadium%2C%20Suez%2C%20Egypt",
+      "stadiumLabel": "Suez Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 8,
+      "home": "Asyut Petroleum",
+      "away": "ZED FC",
+      "stadium": "El Koleya El Harbeya",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-10T17:00:00+02:00",
+      "time": "10 Dec · 17:00",
+      "homeLogo": "assets/clubs/12254.webp",
+      "awayLogo": "assets/clubs/29732.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Koleya%20El%20Harbeya%2C%20Cairo%2C%20Egypt",
+      "stadiumLabel": "El Koleya El Harbeya ↗",
+      "availability": true
+    },
+    {
+      "id": 9,
+      "home": "Abou Qir Fertilizers",
+      "away": "Smouha SC",
+      "stadium": "Alexandria Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-10T20:00:00+02:00",
+      "time": "10 Dec · 20:00",
+      "homeLogo": "assets/clubs/19480.webp",
+      "awayLogo": "assets/clubs/8309.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria%20Stadium%2C%20Alexandria%2C%20Egypt",
+      "stadiumLabel": "Alexandria Stadium ↗",
+      "availability": true
+    },
+    {
+      "id": 10,
+      "home": "Ghazl Elmahala FC",
+      "away": "Al Ahly FC",
+      "stadium": "Ghazl El Mahala Stadium",
+      "stage": "Regular season",
+      "group": "Week Ten",
+      "datetime": "2026-12-10T20:00:00+02:00",
+      "time": "10 Dec · 20:00",
+      "homeLogo": "assets/clubs/8610.webp",
+      "awayLogo": "assets/clubs/8200.webp",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ghazl%20El%20Mahala%20Stadium%2C%20El%20Mahalla%20El%20Kubra%2C%20Gharbia%2C%20Egypt",
+      "stadiumLabel": "Ghazl El Mahala Stadium ↗",
+      "availability": true
+    }
+  ],
+  "stadiums": [
+    {
+      "name": "Suez Stadium",
+      "city": "Suez",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Suez%20Stadium%2C%20Suez%2C%20Egypt"
+    },
+    {
+      "name": "Gehaz El Reyada Stadium",
+      "city": "Cairo",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gehaz%20El%20Reyada%20Stadium%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "name": "Alexandria Stadium",
+      "city": "Alexandria",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Alexandria%20Stadium%2C%20Alexandria%2C%20Egypt"
+    },
+    {
+      "name": "Borg El Arab Stadium",
+      "city": "Alexandria",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Borg%20El%20Arab%20Stadium%2C%20Borg%20El%20Arab%2C%20Egypt"
+    },
+    {
+      "name": "Al Salam Stadium",
+      "city": "Cairo",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Al%20Salam%20Stadium%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "name": "El Koleya El Harbeya",
+      "city": "Cairo",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=El%20Koleya%20El%20Harbeya%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "name": "Ghazl El Mahala Stadium",
+      "city": "El Mahalla El Kubra",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Ghazl%20El%20Mahala%20Stadium%2C%20El%20Mahalla%20El%20Kubra%2C%20Gharbia%2C%20Egypt"
+    }
+  ],
+  "outlets": [
+    {
+      "id": 21,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "Orange · Nasr City · 80 abbas el akkad St.",
+      "nameAr": "اورانج · مدينة نصر · 80 شارع عباس العقاد",
+      "address": "80 abbas el akkad St.",
+      "addressAr": "80 شارع عباس العقاد",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%2080%20abbas%20el%20akkad%20St.%2C%20Nasr%20City%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 23,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "Orange · Downtown · 17 el gomhoreya St.",
+      "nameAr": "اورانج · وسط البلد · 17 شارع الجمهورية",
+      "address": "17 el gomhoreya St.",
+      "addressAr": "17 شارع الجمهورية",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%2017%20el%20gomhoreya%20St.%2C%20Downtown%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 24,
+      "dedicatedTo": "Entertainment",
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "Orange · Mohandseen · 57 Hegaz St. Infront of Hamdeya shazleya Mosque",
+      "nameAr": "اورانج · المهندسين · 57 شارع الحجاز أمام مسجد الحمدية الشاذلية",
+      "address": "57 Hegaz St. Infront of Hamdeya shazleya Mosque",
+      "addressAr": "57 شارع الحجاز أمام مسجد الحمدية الشاذلية",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%2057%20Hegaz%20St.%20Infront%20of%20Hamdeya%20shazleya%20Mosque%2C%20Mohandseen%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 25,
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "Orange · Dokki · 16 Mohy El din Abou el ezz St.",
+      "nameAr": "اورانج · الدقي · 16 محي الدين ابو العز",
+      "address": "16 Mohy El din Abou el ezz St.",
+      "addressAr": "16 محي الدين ابو العز",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%2016%20Mohy%20El%20din%20Abou%20el%20ezz%20St.%2C%20Dokki%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 27,
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "Orange · haram · 360 haram st.",
+      "nameAr": "اورانج · الهرم · 360 شارع الهرم",
+      "address": "360 haram st.",
+      "addressAr": "360 شارع الهرم",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%20360%20haram%20st.%2C%20haram%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 29,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Heliopolis · Dar Al Eshara club, Almaza",
+      "nameAr": "المصرية للاتصلات · مصر الجديدة · مول زمردة - نادى دار الإشارة الماظة",
+      "address": "Dar Al Eshara club, Almaza",
+      "addressAr": "مول زمردة - نادى دار الإشارة الماظة",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Dar%20Al%20Eshara%20club%2C%20Almaza%2C%20Heliopolis%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 30,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Fifth Settlement · shop number S2-30 Downtown - Katameya",
+      "nameAr": "المصرية للاتصلات · التجمع الخامس · داون تاون مول -القطاميه",
+      "address": "shop number S2-30 Downtown - Katameya",
+      "addressAr": "داون تاون مول -القطاميه",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20shop%20number%20S2-30%20Downtown%20-%20Katameya%2C%20Fifth%20Settlement%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 31,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Heliopolis · Al Hegaz Sq.",
+      "nameAr": "المصرية للاتصلات · مصر الجديدة · 34 شارع الحجاز - مصر الجديدة",
+      "address": "Al Hegaz Sq.",
+      "addressAr": "34 شارع الحجاز - مصر الجديدة",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Al%20Hegaz%20Sq.%2C%20Heliopolis%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 32,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Nasr City · 4 Al Tayaran St. Next to Sonesta Hotel",
+      "nameAr": "المصرية للاتصلات · مدينة نصر · سنترال مدينة نصر1 شارع الطيران _ بجوار فندق سونستا",
+      "address": "4 Al Tayaran St. Next to Sonesta Hotel",
+      "addressAr": "سنترال مدينة نصر1 شارع الطيران _ بجوار فندق سونستا",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%204%20Al%20Tayaran%20St.%20Next%20to%20Sonesta%20Hotel%2C%20Nasr%20City%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 33,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Nasr City · 80 Makram Ebeid st., infront of Masjed Al-Iman, Nasr City",
+      "nameAr": "المصرية للاتصلات · مدينة نصر · 80ش مكرم عبيد مدينة نصر",
+      "address": "80 Makram Ebeid st., infront of Masjed Al-Iman, Nasr City",
+      "addressAr": "80ش مكرم عبيد مدينة نصر",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%2080%20Makram%20Ebeid%20st.%2C%20infront%20of%20Masjed%20Al-Iman%2C%20Nasr%20City%2C%20Nasr%20City%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 34,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Fifth Settlement · Concord Mall, South 90, 5th Settlement, New Cairo",
+      "nameAr": "المصرية للاتصلات · التجمع الخامس · مول كونكورد - جنوب ش التسعين , التجمع الخامس - القاهرة الجديدة",
+      "address": "Concord Mall, South 90, 5th Settlement, New Cairo",
+      "addressAr": "مول كونكورد - جنوب ش التسعين , التجمع الخامس - القاهرة الجديدة",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Concord%20Mall%2C%20South%2090%2C%205th%20Settlement%2C%20New%20Cairo%2C%20Fifth%20Settlement%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 35,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · shoubra · Shubra St. In front of Masjed Al Khazendara",
+      "nameAr": "المصرية للاتصلات · شبرا · ش شبرا أمام جامع الخازندارة",
+      "address": "Shubra St. In front of Masjed Al Khazendara",
+      "addressAr": "ش شبرا أمام جامع الخازندارة",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Shubra%20St.%20In%20front%20of%20Masjed%20Al%20Khazendara%2C%20shoubra%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 36,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Abaseya · Ahmed Saeed St.",
+      "nameAr": "المصرية للاتصلات · العباسية · شارع احمد سعيد",
+      "address": "Ahmed Saeed St.",
+      "addressAr": "شارع احمد سعيد",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Ahmed%20Saeed%20St.%2C%20Abaseya%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 38,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Maadi · 7/8 El-Nasr street",
+      "nameAr": "المصرية للاتصلات · المعادى · ٧/٨ شارع النصر امام مؤمن",
+      "address": "7/8 El-Nasr street",
+      "addressAr": "٧/٨ شارع النصر امام مؤمن",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%207%2F8%20El-Nasr%20street%2C%20Maadi%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 39,
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "WE · Mohandseen · Ahmed Orabi St., next to Omar Efendi",
+      "nameAr": "المصرية للاتصلات · المهندسين · ش احمد عرابى بجوار عمر افندى",
+      "address": "Ahmed Orabi St., next to Omar Efendi",
+      "addressAr": "ش احمد عرابى بجوار عمر افندى",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Ahmed%20Orabi%20St.%2C%20next%20to%20Omar%20Efendi%2C%20Mohandseen%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 40,
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "WE · 6th of october · Mall of Egypt, Shop number B053, Mall of Egypt",
+      "nameAr": "المصرية للاتصلات · 6 اكتوبر · مول مصر",
+      "address": "Mall of Egypt, Shop number B053, Mall of Egypt",
+      "addressAr": "مول مصر",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Mall%20of%20Egypt%2C%20Shop%20number%20B053%2C%20Mall%20of%20Egypt%2C%206th%20of%20october%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 41,
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "WE · Giza · 4 Zakaria Ibn Names Street, off Mourad Giza International Street",
+      "nameAr": "المصرية للاتصلات · الجيزة · 4 شارع زكريا ابن ناميس من شارع مراد الجيزة الدولى",
+      "address": "4 Zakaria Ibn Names Street, off Mourad Giza International Street",
+      "addressAr": "4 شارع زكريا ابن ناميس من شارع مراد الجيزة الدولى",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%204%20Zakaria%20Ibn%20Names%20Street%2C%20off%20Mourad%20Giza%20International%20Street%2C%20Giza%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 42,
+      "city": "Alexandria",
+      "cityAr": "الاسكندرية",
+      "name": "WE · Semouha · 15 Edmond vermon",
+      "nameAr": "المصرية للاتصلات · سموحة · 15 شارع ادمون فيرمون سموحه",
+      "address": "15 Edmond vermon",
+      "addressAr": "15 شارع ادمون فيرمون سموحه",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%2015%20Edmond%20vermon%2C%20Semouha%2C%20Alexandria%2C%20Egypt"
+    },
+    {
+      "id": 43,
+      "city": "Alexandria",
+      "cityAr": "الاسكندرية",
+      "name": "WE · Moharam Bek · Al Otto",
+      "nameAr": "المصرية للاتصلات · محرم بيك · الاوتو, محطة مصر",
+      "address": "Al Otto",
+      "addressAr": "الاوتو, محطة مصر",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Al%20Otto%2C%20Moharam%20Bek%2C%20Alexandria%2C%20Egypt"
+    },
+    {
+      "id": 44,
+      "city": "Ismailia",
+      "cityAr": "الاسماعيلية",
+      "name": "WE · Ismailia · El Sultan Hussein St. Al-Ismailia",
+      "nameAr": "المصرية للاتصلات · الاسماعيلية · شارع السلطان حسين الإسماعيلية",
+      "address": "El Sultan Hussein St. Al-Ismailia",
+      "addressAr": "شارع السلطان حسين الإسماعيلية",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20El%20Sultan%20Hussein%20St.%20Al-Ismailia%2C%20Ismailia%2C%20Ismailia%2C%20Egypt"
+    },
+    {
+      "id": 45,
+      "city": "Ismailia",
+      "cityAr": "الاسماعيلية",
+      "name": "WE · Ismailia · Ahmed Orabi",
+      "nameAr": "المصرية للاتصلات · الاسماعيلية · سنترال أحمد عرابى بالاسماعيلية ميدان عرابى",
+      "address": "Ahmed Orabi",
+      "addressAr": "سنترال أحمد عرابى بالاسماعيلية ميدان عرابى",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Ahmed%20Orabi%2C%20Ismailia%2C%20Ismailia%2C%20Egypt"
+    },
+    {
+      "id": 46,
+      "city": "Port Said",
+      "cityAr": "بورسعيد",
+      "name": "WE · Port Said · Intersection of Mohamed Ghandar & Raafat Gabr St.",
+      "nameAr": "المصرية للاتصلات · بورسعيد · تقاطع شارعى محمد غندر ورأفت جبر",
+      "address": "Intersection of Mohamed Ghandar & Raafat Gabr St.",
+      "addressAr": "تقاطع شارعى محمد غندر ورأفت جبر",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Intersection%20of%20Mohamed%20Ghandar%20%26%20Raafat%20Gabr%20St.%2C%20Port%20Said%2C%20Port%20Said%2C%20Egypt"
+    },
+    {
+      "id": 47,
+      "city": "Suez",
+      "cityAr": "السويس",
+      "name": "WE · Suez · Al Mahkama St., Al Malaha",
+      "nameAr": "المصرية للاتصلات · السويس · الملاحه شارع المحكمه",
+      "address": "Al Mahkama St., Al Malaha",
+      "addressAr": "الملاحه شارع المحكمه",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Al%20Mahkama%20St.%2C%20Al%20Malaha%2C%20Suez%2C%20Suez%2C%20Egypt"
+    },
+    {
+      "id": 48,
+      "city": "Gharbeya",
+      "cityAr": "الغربية",
+      "name": "WE · Mahala · Talaat Harb St.",
+      "nameAr": "المصرية للاتصلات · المحلة · بنزايون بجوار محطة القطار - المحلة - شارع طلعت حرب",
+      "address": "Talaat Harb St.",
+      "addressAr": "بنزايون بجوار محطة القطار - المحلة - شارع طلعت حرب",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Talaat%20Harb%20St.%2C%20Mahala%2C%20Gharbeya%2C%20Egypt"
+    },
+    {
+      "id": 49,
+      "city": "Hurghada",
+      "cityAr": "الغردقة",
+      "name": "WE · Hurghada · Hurgada(Dahar)",
+      "nameAr": "المصرية للاتصلات · الغردقة · ميدان الدهار",
+      "address": "Hurgada(Dahar)",
+      "addressAr": "ميدان الدهار",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Hurgada%28Dahar%29%2C%20Hurghada%2C%20Hurghada%2C%20Egypt"
+    },
+    {
+      "id": 50,
+      "city": "Alexandria",
+      "cityAr": "الاسكندرية",
+      "name": "WE · Al Ibrahimeya · Al Hureya Road, next to the Electricity Company",
+      "nameAr": "المصرية للاتصلات · الابراهيميه · ١٧٠ طريق الحريه بجوار شركة الكهرباء، الابراهيميه",
+      "address": "Al Hureya Road, next to the Electricity Company",
+      "addressAr": "١٧٠ طريق الحريه بجوار شركة الكهرباء، الابراهيميه",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Al%20Hureya%20Road%2C%20next%20to%20the%20Electricity%20Company%2C%20Al%20Ibrahimeya%2C%20Alexandria%2C%20Egypt"
+    },
+    {
+      "id": 54,
+      "dedicatedTo": "Entertainment",
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "Orange · Heliopolis · 110 EL Merghany St.",
+      "nameAr": "اورانج · مصر الجديدة · شارع الميرغني 110",
+      "address": "110 EL Merghany St.",
+      "addressAr": "شارع الميرغني 110",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%20110%20EL%20Merghany%20St.%2C%20Heliopolis%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 55,
+      "dedicatedTo": "Entertainment",
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "Orange · 6th of october · Mall of Arabia shop # 247/248 interance # 21",
+      "nameAr": "اورانج · 6 اكتوبر · مول العرب محل رقم #247/248 بوابة دخول رقم 21",
+      "address": "Mall of Arabia shop # 247/248 interance # 21",
+      "addressAr": "مول العرب محل رقم #247/248 بوابة دخول رقم 21",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%20Mall%20of%20Arabia%20shop%20%23%20247%2F248%20interance%20%23%2021%2C%206th%20of%20october%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 56,
+      "dedicatedTo": "Entertainment",
+      "city": "Alexandria",
+      "cityAr": "الاسكندرية",
+      "name": "Orange · Semouha · 32 taawenyat smouha, 14th of may bridge Rd ,Ezbet saad, Sidi gaber ,Alexandria",
+      "nameAr": "اورانج · سموحة · 32 تعاونيات سموحه كوبري 14 مايو عزبه سعد -سيدي جابر الاسكندريه",
+      "address": "32 taawenyat smouha, 14th of may bridge Rd ,Ezbet saad, Sidi gaber ,Alexandria",
+      "addressAr": "32 تعاونيات سموحه كوبري 14 مايو عزبه سعد -سيدي جابر الاسكندريه",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%2032%20taawenyat%20smouha%2C%2014th%20of%20may%20bridge%20Rd%20%2CEzbet%20saad%2C%20Sidi%20gaber%20%2CAlexandria%2C%20Semouha%2C%20Alexandria%2C%20Egypt"
+    },
+    {
+      "id": 58,
+      "dedicatedTo": "Entertainment",
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "Tazkarti booth · El Sheikh zayed · Karma mall in front of Rabwa 2 mosque - St.300",
+      "nameAr": "منفذ تذكرتي · الشيخ زايد · الكارما مول امام مسجد الربوة 2 شارع 300",
+      "address": "Karma mall in front of Rabwa 2 mosque - St.300",
+      "addressAr": "الكارما مول امام مسجد الربوة 2 شارع 300",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tazkarti%20booth%2C%20Karma%20mall%20in%20front%20of%20Rabwa%202%20mosque%20-%20St.300%2C%20El%20Sheikh%20zayed%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 65,
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "WE · Fifth Settlement · Downtown mall - katameya",
+      "nameAr": "المصرية للاتصلات · التجمع الخامس · داون تاون مول - القطامية",
+      "address": "Downtown mall - katameya",
+      "addressAr": "داون تاون مول - القطامية",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Downtown%20mall%20-%20katameya%2C%20Fifth%20Settlement%2C%20Cairo%2C%20Egypt"
+    },
+    {
+      "id": 72,
+      "dedicatedTo": "Entertainment",
+      "city": "Giza",
+      "cityAr": "الجيزة",
+      "name": "Orange · El Sheikh zayed · Dandy Mega Mall",
+      "nameAr": "اورانج · الشيخ زايد · داندي ميجا مول",
+      "address": "Dandy Mega Mall",
+      "addressAr": "داندي ميجا مول",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%20Dandy%20Mega%20Mall%2C%20El%20Sheikh%20zayed%2C%20Giza%2C%20Egypt"
+    },
+    {
+      "id": 73,
+      "city": "sharkeya",
+      "cityAr": "الشرقية",
+      "name": "WE · El zagazig · Zagazig , Second District, Governate street Next to B-Tech",
+      "nameAr": "المصرية للاتصالات · الزقازيق · الزقازيق قسم تاني شارع المحافظة بجوار بي تيك",
+      "address": "Zagazig , Second District, Governate street Next to B-Tech",
+      "addressAr": "الزقازيق قسم تاني شارع المحافظة بجوار بي تيك",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=WE%2C%20Zagazig%20%2C%20Second%20District%2C%20Governate%20street%20Next%20to%20B-Tech%2C%20El%20zagazig%2C%20sharkeya%2C%20Egypt"
+    },
+    {
+      "id": 74,
+      "dedicatedTo": "Entertainment",
+      "city": "Cairo",
+      "cityAr": "القاهرة",
+      "name": "Orange · Fifth Settlement · Arabella Plaza Mall , Fifth Settlement , New Cairo",
+      "nameAr": "اورانج · التجمع الخامس · مول اربيلا بلازا  - التجمع الخامس - القاهرة الجديدة",
+      "address": "Arabella Plaza Mall , Fifth Settlement , New Cairo",
+      "addressAr": "مول اربيلا بلازا  - التجمع الخامس - القاهرة الجديدة",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%20Arabella%20Plaza%20Mall%20%2C%20Fifth%20Settlement%20%2C%20New%20Cairo%2C%20Fifth%20Settlement%2C%20Cairo%2C%20Egypt"
+    }
+  ],
+  "categories": [
+    {
+      "title": "About Tazkarti ID",
+      "items": [
+        {
+          "question": "What is a Tazkarti ID?",
+          "answer": "Tazkarti ID is a unique identification card used to identify a fan registered in Tazkarti system. It allows access to any sports stadium for matches around Egypt. Besides the ticket, it acts as an entry pass and an access tool to stadiums."
+        },
+        {
+          "question": "Why do I need to register for a Tazkarti ID?",
+          "answer": "Fans MUST apply for a Tazkarti ID to be able to book tickets and attend matches."
+        },
+        {
+          "question": "How much does a Tazkarti ID cost?",
+          "answer": "It costs 220 Egyptian pounds to obtain Tazkarti ID. However, to get Tazkarti ID, you must purchase a ticket."
+        },
+        {
+          "question": "How can I get my Tazkarti ID card?",
+          "answer": "In order to be able to get your ticket you must first register and then buy a ticket, after that you can collect your ticket with your ticket from any authorized outlet. Visit our stores page for more information."
+        },
+        {
+          "question": "Where can I receive my Tazkarti ID?",
+          "answer": "You can pick it up from any of our authorized outlets.\nVisit Our Stores page for more\ninformation."
+        },
+        {
+          "question": "What if I lost my Tazkarti ID card?",
+          "answer": "In case of losing your Tazkarti ID card, you must go to one of our authorized outlets and request a reprint, along with payment for the cost of the extraction, by presenting a valid national ID card or a valid passport."
+        },
+        {
+          "question": "Can someone else receive my Tazkarti ID card?",
+          "answer": "Yes, you can authorize someone else to receive your Tazkarti ID card from an authorized outlet, whether this\nperson has a Tazkarti ID or not. However, you have to first purchase your first ticket to be eligible for a Tazkarti ID.\nTo authorize someone to receive your Tazkarti ID card, do the following:\n• Sign in to your account, and then click My Profile.\n• Click Authorize Friend to Collect.\n•\nSpecify how to identify this person, whether by National ID or Tazkarti ID, and then enter the person’s\nfull name and ID number, or Tazkarti ID number.\n• Click Authorize\nThis person can receive your Tazkarti ID card, and your tickets as well, from authorized outlets after presenting\nhis or her proof of identity."
+        }
+      ]
+    },
+    {
+      "title": "Tazkarti ID Registration",
+      "items": [
+        {
+          "question": "I've registered before to attend AFCON, do I have to register again to attend new matches?",
+          "answer": "No, you do not have to register again; your account is still valid. You can use your Tazkarti ID number and password to sign in and book tickets, and you can use your Tazkarti ID card to attend matches you book tickets for.\n• If you have forgotten your Tazkarti ID number, you can use the Sign in page to receive it on your mobile or email address after providing your national ID or passport number.\n• If you have forgotten your password, you can use the Sign in page to reset your password and receive a new password on your email or mobile after providing your Tazkarti ID number and the last four digits of your national ID or passport number."
+        },
+        {
+          "question": "I’m Egyptian, what are the conditions to register for a Tazkarti ID?",
+          "answer": "You must:\n• Be above 12 years old.\n• Attach a personal photo with white background.\n• Have a valid National ID.\n• Have a mobile number."
+        },
+        {
+          "question": "I’m not Egyptian, what are the conditions to register for a Tazkarti ID?",
+          "answer": "You must:\n• Have a valid passport.\n• Attach a personal photo with white background.\n• Have a personal email address."
+        },
+        {
+          "question": "I’m Egyptian, how can I register for a Tazkarti ID?",
+          "answer": "To register for a Tazkarti ID, follow these steps.\n• Click Register.\n• Click Egyptian.\n•\nSelect your preferred language of communication, and enter your email. The emails and SMS messages\nyou receive are written in the preferred language of communication you select.\n• Select the I have read and agree to the Terms & Conditions check box to accept the Terms and Conditions.\n•\nSelect the I’m not a robot check box, and then select the images as required to\nproceed.\n•\nEnter your mobile number, and then click Send. A code is sent to the mobile\nnumber that you have entered.\n• Enter the verification code, and then click Verify.\n•\nClick Proceed, and then enter your personal information as per your National ID\nand birth certificate.\n•\nClick Proceed, and then attach the image of your National ID and your personal\nphoto. The personal photo will be printed on your Tazkarti ID.\n• Click Proceed, and wait till the information you have entered is verified.\nIf verified, your registration request is sent to the authorized parties to review it. If accepted,\nyou will receive an SMS and email with your Tazkarti ID number and password to sign in to your account,\nstart booking tickets, and get your Tazkarti ID.\nOtherwise, you will receive a Request Code to update\nthe request and resubmit it."
+        },
+        {
+          "question": "I’m not Egyptian, how can I register for a Tazkarti ID?",
+          "answer": "To register for a Tazkarti ID, follow these steps.\n• Click Register.\n• Click Other Nationalities.\n•\nSelect your country of nationality, select your preferred language of communication, and enter\nyour mobile number. The emails and SMS messages you receive are written in the preferred language of\ncommunication you select.\n• Select the I have read and agree to the Terms & Conditions check box to accept the Terms and Conditions.\n•\nSelect the I’m not a robot check box, and then select the images as required to\nproceed.\n•\nEnter your email address, and then click Send. A code is sent to the email\naddress that you have entered.\n• Enter the verification code, and then click Verify.\n•\nClick Proceed, and then enter your personal information as per your passport.\n•\nClick Proceed, and then attach the image of your passport and your personal\nphoto. The personal photo will be printed on your Tazkarti ID.\n• Click Proceed.\nYour registration request is sent to the authorized parties for review. If accepted, you will receive\nan email with your Tazkarti ID number and password to sign in to your account, start booking tickets, and\nget your Tazkarti ID.\nOtherwise, you will receive a Request Code to update the request and resubmit it."
+        },
+        {
+          "question": "I’m under 12 and I want to book a ticket; what should I do?",
+          "answer": "You cannot register for a Tazkarti ID by yourself as you are underage. However, you can ask an adult from\nyour family to register for a Tazkarti ID and after approving the request, he or she can add you as a\ndependent. After approving the dependent request, he or she can book tickets for you.\nNote that this person must have a valid National ID in case you are Egyptians, or both you and this\nperson must have valid passports in case you are from another country."
+        },
+        {
+          "question": "My registration request is rejected; what should I do?",
+          "answer": "If your registration request is rejected, you will receive a request code via SMS and email.\nUse this code to update your registration request and submit it again to be reviewed.\nFollow these steps to update your request.\n• Click Update Information.\n• Enter the request code you have received.\n•\nEnter the last 4 numbers of your National ID if you are Egyptian or of your passport number for\nother nationalists.\n• Click Check Request.\n• Edit your request, and then click Proceed.\nYour request is sent for review again. Note that your National ID or passport number will be blocked\nif your request is rejected for three times."
+        },
+        {
+          "question": "I don’t have a personal photo that matches the required criteria; what should I\ndo?",
+          "answer": "You can use your mobile camera to capture an image of you. It’s preferred to ask someone else to\ncapture the image. However, the captured image has to meet the same required conditions."
+        },
+        {
+          "question": "I have not received any response regarding my request; what should I\ndo?",
+          "answer": "Contact the Customer Service at 15355, or send a message through the Contact us page."
+        }
+      ]
+    },
+    {
+      "title": "My Account",
+      "items": [
+        {
+          "question": "I’ve received my Tazkarti ID number and password; what shall I do next?",
+          "answer": "Use your Tazkarti ID number and password to sign in to Tazkarti to start your experience with booking your favorite matches."
+        },
+        {
+          "question": "Can I update my registered information?",
+          "answer": "In case your request is rejected, you can update only information that you are required to update.\nHowever, after accepting your request, you cannot edit any of the personal information you have\nprovided; you can edit only your account information, such as your password and language of\ncommunication."
+        },
+        {
+          "question": "I have forgotten my Tazkarti ID number; what should I do?",
+          "answer": "You can either contact the Customer Service at 15355 or request to receive your Tazkarti ID number on your mobile or email address.\nTo receive your Tazkarti ID number, do the following:\n• Click Sign in, and then click Forgot your Tazkarti ID?\n• Enter your national ID or passport number.\n•\nSelect the I’m not a robot check box, and then select the images as required to\nproceed.\n• Click Send. Your registered Tazkarti ID number is sent to you via SMS or email."
+        },
+        {
+          "question": "I have forgotten my password; what should I do?",
+          "answer": "You can either contact the Customer Service at 15355 or request a new password that\nyou can use to sign in to your account.\nTo request a new password, do the following:\n• Click Sign in, and then click Forgot Password?\n• Enter your Tazkarti ID number and the last 4 digits of your National ID or passport number.\n•\nSelect the I’m not a robot check box, and then select the images as required to\nproceed.\n• Click Reset Password. A new password is sent to you via SMS or email.\nUse the new password to sign in to your account."
+        },
+        {
+          "question": "How can I change my password?",
+          "answer": "• Sign in to Tazkarti.\n•\nGo to My Profile, and then in the Account Information part,\nclick Update.\n•\nIn the Password box, enter a new password, and re-enter it again in the\nConfirm Password box.\n• Click Save."
+        },
+        {
+          "question": "How can I change the language of the emails and SMS messages I receive?",
+          "answer": "You receive emails and SMS messages written in the language of communication selected when you\nregistered; however, you can change it.\n• Sign in to Tazkarti.\n•\nGo to My Profile, and then in the Account Information part,\nclick Update.\n•\nIn the Language of Communication box, select the language you want for the SMS\nand emails you will receive.\n• Click Save."
+        }
+      ]
+    },
+    {
+      "title": "Family and Friends",
+      "items": [
+        {
+          "question": "I want to bring my family to the match; what should I do?",
+          "answer": "Each of your family members who is above 12 years has to independently register for a Tazkarti ID, and after approving\nthe registration requests, you can book tickets for them.\nHowever, you can add your family\nmembers who are between 3 and 12 years as dependents, and you can book tickets for them.\nTo add a new dependent, follow these steps.\n• Sign in to Tazkarti, and then click Dependents.\n•\nIn the Dependents page, click Add New Dependent, enter the required information,\nand upload the required documents.\n• Click Proceed to submit the request and wait till the request is approved.\nYou have to repeat these steps to add each of your dependents who are under 12. Note that if the\nrequest is rejected, you can update and resubmit it."
+        },
+        {
+          "question": "My request to add one of my family members as dependent is rejected; what should I\ndo?",
+          "answer": "You can update the request and resubmit it again. Note that if this family member is above 12 years,\nhe or she has to register for a separate Tazkarti ID.\nTo update a rejected request, do the following:\n• Sign in to Tazkarti, and then click Dependents.\n•\nOn the Dependents list, find the rejected request, and then click Update Request.\n• Edit your request, and then click Proceed.\nThe request is sent for review again. Note that the dependent's National ID or passport number will be\nblocked if the request is rejected for three times."
+        }
+      ]
+    },
+    {
+      "title": "Matches and Tickets",
+      "items": [
+        {
+          "question": "What should I do to get a ticket for a match?",
+          "answer": "• Use your Tazkarti ID and password to sign in to your account, or register online to create an account, and then sign in.\n• Search for the match you want and book the required tickets.\n• Pay for the tickets you booked either by credit card or through Fawry network.\n• Print your tickets at any of our authorized outlets.\nNote that if you select to pay through Fawry network, you will have only 4 hours to complete the payment before your booking expires. So, before choosing Fawry, make sure that you are booking your tickets in a suitable time for you where you are able to pay for them within the 4 hours.\nFawry option will not be available if you miss the payment deadline for two times, and in this case, only payment by credit card will be available."
+        },
+        {
+          "question": "Can I buy a ticket on the same day of the match?",
+          "answer": "Yes, you can buy a ticket on the same day of the match if there are available tickets. However, you have to get your ticket printed from any of our authorized outlets and get into the stadium before gates are closed."
+        },
+        {
+          "question": "How much is the ticket?",
+          "answer": "Ticket prices vary according to the match and the category of the ticket."
+        },
+        {
+          "question": "How many tickets can I book for a match?",
+          "answer": "The maximum number of tickets you can book for a single match is only 6 tickets. However, these tickets have to be assigned to different fans. A fan cannot have more than one ticket assigned per match."
+        },
+        {
+          "question": "Can I select the seat when I book a ticket for a match?",
+          "answer": "No, you cannot select a specific seat when you book a ticket. You can only select the team you want and the ticket category. Only general admission is available for each category; first come, first served."
+        },
+        {
+          "question": "How can I book a ticket and pay for it?",
+          "answer": "• Sign in to your account.\n• Go to Matches, and search for the match you want.\n• On the matches list, for the required match, click Book Ticket.\n•\nSelect your favorite team and specify the number of tickets you want, and then click Proceed.\n•\nSpecify for whom you book each ticket, whether yourself or your approved dependents. You can also\nassign tickets for others; just enter the Tazkarti ID of the person you want to assign the ticket for,\nand then click Add Another Fan.\n•\nIf you want to book tickets for another match, click Book Another Match, and\nfollow the previous steps to add the tickets to your cart.\n• When you finish adding the tickets to your cart, click Proceed to Checkout.\n•\nReview your order details, and if required, add or delete tickets for the same match, or book\ntickets for another match.\n•\nTo place your order, click Pay Now.\n•\nChoose how you want to pay, whether by credit card or through Fawry network. Enter any required\ninformation depending on your choice .\n• Click Confirm when you finish.\nNote that if you choose to pay through Fawry network, you have to complete the payment within the\nallowed time period to avoid cancelling your ticket application."
+        },
+        {
+          "question": "Can I book tickets for others?",
+          "answer": "Yes, you can book tickets for others who have Tazkarti IDs, whether they are your dependents or\nother persons.\nTo book a ticket for another person, follow these steps.\n• Sign in to your account.\n• Go to Matches, and search for the match you want.\n• On the matches list, for the required match, click Book Ticket.\n•\nSelect your favorite team and specify the number of tickets you want to book. Then click\nProceed.\n•\nSpecify for whom you book each ticket. To assign tickets for others; just enter the Tazkarti ID of the\nperson you want to assign the ticket for, and then click Add Another Fan.\n• Complete booking tickets and paying for them as usual."
+        },
+        {
+          "question": "How can I get my tickets?",
+          "answer": "You can receive your tickets only after completing the payment process either by credit or through\nFawry network. You can collect your tickets from any authorized outlet. Visit Our Stores page for more\ninformation."
+        },
+        {
+          "question": "Can someone else collect my tickets?",
+          "answer": "Yes, you can authorize someone else to collect your tickets from an authorized outlet, whether this\nperson has a Tazkarti ID or not.\nTo authorize someone to collect your tickets, do the following:\n• Sign in to your account, and then click My Profile.\n• Click Authorize Friend to Collect.\n•\nSpecify how to identify this person, whether by National ID or Tazkarti ID, and then enter the person’s\nfull name and ID number, or Tazkarti ID number.\n• Click Authorize.\nThis person can receive your tickets from authorized outlets after presenting his or her proof of\nidentity."
+        },
+        {
+          "question": "When can I receive my tickets?",
+          "answer": "You can receive your tickets from any of our authorized outlets directly after completing the payment\nprocess."
+        },
+        {
+          "question": "When do stadium gates open?",
+          "answer": "Gate opening and closing times are announced each match day."
+        },
+        {
+          "question": "I don’t want my ticket anymore; can I cancel it and get my money back?",
+          "answer": "Unfortunately, you cannot exchange or get a refund for your purchased tickets. Note also that no one except you can use these tickets to attend the matches.\nSo, be sure before booking or purchasing any ticket."
+        },
+        {
+          "question": "What are the things that I cannot bring with me to the stadium?",
+          "answer": "You cannot bring any of the following to the stadium.\n• Charger cable\n• Earphones\n• Lighter\n• Sharp objects\n• Water bottles\n• Perfumes and body sprays\n• Food\n• Fireworks\n• Alcohol"
+        }
+      ]
+    }
+  ]
+}
