@@ -7,8 +7,6 @@ import sportsData from './data/sports.json';
 import VenueSection from './components/VenueSection.jsx';
 import ThemedSelect from './components/ThemedSelect.jsx';
 const asset = path => `/${path}`;
-const homeHeroImages = ['/assets/backgrounds/hero.webp'];
-const matchHeroImages = ['/assets/backgrounds/matchday.webp'];
 const eventHeroImages = [
   '/assets/featured/x.jpg',
   '/assets/featured/taha.webp',
@@ -52,46 +50,21 @@ function formatMatchDateTime(dateTime, language) {
   }).format(date);
   return `${dateLabel} · ${language === 'ar' ? timeLabel : timeLabel.toUpperCase()}`;
 }
-function HeroArtwork({ images = homeHeroImages }) {
-  const [readyImages, setReadyImages] = useState([]);
-  const [activeIndex, setActiveIndex] = useState(0);
-
+function useHeroMotion() {
   useEffect(() => {
     let cancelled = false;
-    async function loadImages() {
-      for (const src of images) {
-        if (cancelled) return;
-        const image = new Image();
-        image.src = src;
-        try {
-          await image.decode();
-        } catch {
-          continue;
-        }
-        if (!cancelled) setReadyImages(ready => [...ready, src]);
-      }
-    }
-    loadImages();
-    return () => { cancelled = true; };
-  }, [images]);
-
-  useEffect(() => {
-    if (readyImages.length < 2) return;
-    const timer = window.setInterval(() => {
-      setActiveIndex(index => (index + 1) % readyImages.length);
-    }, 3000);
-    return () => window.clearInterval(timer);
-  }, [readyImages.length]);
-
-  return <div className={readyImages.length ? 'halo hero-art-ready' : 'halo'} aria-hidden="true">
-    <div className="rim"><div className="scene">
-      {images.length > 1 && <div className="hero-event-covers">
-        {readyImages.map((src, index) => <div key={src}
-          className={index === activeIndex ? 'hero-event-cover is-active' : 'hero-event-cover'}
-          style={{ backgroundImage: `url(${src})` }} />)}
-      </div>}
-    </div></div>
-  </div>;
+    let motionScript;
+    ensureGsap().then(() => {
+      if (cancelled) return;
+      motionScript = document.createElement('script');
+      motionScript.src = `/scripts/hero-motion.js?mount=${Date.now()}`;
+      document.body.append(motionScript);
+    }).catch(error => console.error('Hero animation failed to load.', error));
+    return () => {
+      cancelled = true;
+      motionScript?.remove();
+    };
+  }, []);
 }
 function useAboutIntroMotion() {
   useEffect(() => {
@@ -270,6 +243,7 @@ function Home() {
   const {
     t, language
   } = useI18n();
+  useHeroMotion();
   useEffect(() => {
     let cancelled = false;
     const scripts = [];
@@ -289,7 +263,7 @@ function Home() {
     };
   }, []);
   return <main>
-    <section id="home" className="hero"><HeroArtwork /><div className="intro"><h1>{t("Feel it live")}</h1><p>{t("Book tickets to live matches, concerts and shows across Egypt.")}</p><div className="choices">
+    <section id="home" className="hero"><div className="halo" aria-hidden="true"><div className="rim"><div className="scene" /></div></div><div className="intro"><h1>{t("Feel it live")}</h1><p>{t("Book tickets to live matches, concerts and shows across Egypt.")}</p><div className="choices">
       <Link className="choice-card choice-events" to="/events"><span className="choice-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M13 19 16 40h16l3-21M13 19h22" /><path d="M16 19c0-2 3.6-3 8-3s8 1 8 3-3.6 3-8 3-8-1-8-3Z" /><path d="m18 18 2 3m4-5v5m4-5-2 5M19 15a3 3 0 1 1 5-2 3 3 0 1 1 5 2" /></svg></span><span className="choice-copy"><strong>{t("Entertainment")}</strong><span>{t("Event Tickets")}</span></span></Link>
       <Link className="choice-card choice-sports" to="/matches"><span className="choice-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 22c0-4 8-7 18-7s18 3 18 7-8 7-18 7-18-3-18-7Z" /><path d="M6 22v8c0 4 8 7 18 7s18-3 18-7v-8M6 27c0 4 8 7 18 7s18-3 18-7M20 37v5h8v-5M17 42h14" /><path d="M21 15V8h6v7m-8-4h10" /></svg></span><span className="choice-copy"><strong>{t("Sports")}</strong><span>{t("Match Tickets")}</span></span></Link>
     </div></div></section>
@@ -321,6 +295,8 @@ function Events() {
   const {
     t, language
   } = useI18n();
+  useHeroMotion();
+  const [heroImageIndex, setHeroImageIndex] = useState(0);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [venue, setVenue] = useState('');
@@ -354,6 +330,12 @@ function Events() {
   const eventCities = [...new Set(eventOutlets.map(outlet => outlet.city))].sort();
   const [eventOutletCity, setEventOutletCity] = useState('Cairo');
   const [selectedEventOutletId, setSelectedEventOutletId] = useState(eventOutlets.find(outlet => outlet.city === 'Cairo')?.id ?? eventOutlets[0]?.id);
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setHeroImageIndex(index => (index + 1) % eventHeroImages.length);
+    }, 3000);
+    return () => window.clearInterval(timer);
+  }, []);
   const venues = [...new Set(catalog.events.map(event => event.venue))].sort();
   const dates = [...new Set(catalog.events.flatMap(event => event.days))].sort();
   const categories = catalog.categories.map(category => {
@@ -371,7 +353,7 @@ function Events() {
   useScrollReveal('.events-page .reveal-on-scroll', categories.map(category => `${category.id}:${category.filteredEvents.length}`).join('|'));
   return <main className="events-page app-directory" id="top">
       <section className="hero hero-events">
-        <HeroArtwork images={eventHeroImages} />
+        <div className="halo" aria-hidden="true"><div className="rim"><div className="scene"><div className="hero-event-covers">{eventHeroImages.map((image, index) => <div key={image} className={`hero-event-cover${index === heroImageIndex ? ' is-active' : ''}`} style={{ backgroundImage: `url(${image})` }} />)}</div></div></div></div>
       </section>
       <div className="events-wrap">
         <section id="categories">
@@ -577,10 +559,11 @@ function About() {
   const [introActive, setIntroActive] = useState(0);
   const [pillarActive, setPillarActive] = useState(0);
   const [valueActive, setValueActive] = useState(0);
+  useHeroMotion();
   useAboutIntroMotion();
   return <main className="about-page">
     <section className="hero about-page-hero" aria-labelledby="about-title">
-      <HeroArtwork />
+      <div className="halo" aria-hidden="true"><div className="rim"><div className="scene" /></div></div>
       <div className="intro"><h1 id="about-title">{t("About Tazkarti")}</h1></div>
     </section>
     <div className="about-page-content">
@@ -604,9 +587,10 @@ function About() {
 }
 function Contact() {
   const { t } = useI18n();
+  useHeroMotion();
   return <main className="contact-page">
     <section className="hero about-page-hero contact-page-hero" aria-labelledby="contact-title">
-      <HeroArtwork />
+      <div className="halo" aria-hidden="true"><div className="rim"><div className="scene" /></div></div>
       <div className="intro"><h1 id="contact-title">{t("Contact Us")}</h1></div>
     </section>
     <div className="contact-page-content">
@@ -915,6 +899,7 @@ function AccountRecoveryPage({ mode }) {
 }
 function Faqs() {
   const { t } = useI18n();
+  useHeroMotion();
   const [query, setQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState(sportsData.categories[0]?.title || '');
   const searchTerm = query.trim().toLocaleLowerCase();
@@ -927,7 +912,7 @@ function Faqs() {
   const topicId = title => `faq-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
   return <main className="faq-page">
     <section className="hero about-page-hero faq-page-hero" aria-labelledby="faq-title">
-      <HeroArtwork />
+      <div className="halo" aria-hidden="true"><div className="rim"><div className="scene" /></div></div>
       <div className="intro"><h1 id="faq-title">{t("FAQs")}</h1></div>
     </section>
     <label className="faq-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg><input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={t("Search questions and answers")} aria-label={t("Search questions and answers")} />{query && <button type="button" onClick={() => setQuery('')} aria-label={t("Clear search")}>×</button>}</label>
@@ -939,6 +924,7 @@ function Sports() {
   const {
     t, language
   } = useI18n();
+  useHeroMotion();
   const track = useRef(null);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [filters, setFilters] = useState({
@@ -986,7 +972,7 @@ function Sports() {
   }
   return <main className="sports" id="top">
     <section className="hero hero-matches">
-      <HeroArtwork images={matchHeroImages} />
+      <div className="halo" aria-hidden="true"><div className="rim"><div className="scene" /></div></div>
       <div className="intro">
         <h1>{t("Matches")}</h1>
       </div>
