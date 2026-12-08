@@ -848,6 +848,13 @@ html[data-theme="light"] .page-sports .sports .finder select {
   background: #f0f3ec;
   color: #29372c;
 }
+html[data-theme="light"] .page-events .event-filters .themed-select-trigger,
+html[data-theme="light"] .page-sports .sports .finder .themed-select-trigger {
+  border-color: #b1c3ae;
+  background: #f0f3ec;
+  color: #29372c;
+  color-scheme: light;
+}
 html[data-theme="light"] .page-events .event-filters input::placeholder { color: #728074; }
 html[data-theme="light"] .page-events .event-filters .event-search-field { border-color: #b1c3ae; background: #f0f3ec; }
 html[data-theme="light"] .page-events .event-filters .event-search-field:focus-within { border-color: #53835d; background: #f5f7f1; }
@@ -1007,6 +1014,12 @@ html[data-theme="light"] :is(.page-events .mobile-filter-toggle,.page-sports .sp
   box-shadow: 0 0 0 1px #6bbd7d35,0 12px 28px -22px #5aa76e99;
   transform: translateY(-2px);
 }
+html[data-theme="light"] .page-events .collection-page .collection-filters {
+  border-color: #c4cfc2;
+  background: linear-gradient(135deg,#e9eee7,#e3e9e1);
+  box-shadow: 0 8px 22px -20px #334e3840;
+}
+html[data-theme="light"] .page-events .category-back-row :is(.category-back-below,.category-listings-count) { color:#42684a; }
 
 /* Keep every text link free of underlines in both color themes. */
 html :is(a, a:hover, a:focus, a:active) { text-decoration: none !important; }
