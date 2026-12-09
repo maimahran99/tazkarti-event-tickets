@@ -194,7 +194,7 @@ function Header({ theme, onToggleTheme }) {
       </div>
       <div className="nav-account">
         <Link className="nav-register" to="/register"><svg className="nav-action-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5" /><path d="M3 20v-1.5a6 6 0 0 1 6-6h1M18 14v7m-3.5-3.5h7" /></svg>{t("Register")}</Link>
-        <Link className="login" to="/login"><svg className="nav-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5M10 8l4 4-4 4m4-4H3" /></svg>{t("Log in")}</Link>
+        <Link className="login" to="/login"><svg className="nav-action-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5M10 8l4 4-4 4m4-4H3" /></svg>{t("Sign in")}</Link>
         <Link className="nav-update" to="/account/update"><span aria-hidden="true">↻</span>{t("Update Information")}</Link>
       </div>
       <div className={`language-menu${languageOpen ? ' is-open' : ''}`} ref={languageMenuRef}>
