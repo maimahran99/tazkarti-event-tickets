@@ -56,25 +56,35 @@ function useHeroMotion() {
     const gsap = window.gsap;
     if (!hero || !gsap) return;
 
+    const halo = hero.querySelector('.halo');
+    const introItems = hero.querySelectorAll('.intro > *');
+    if (!halo && !introItems.length) return;
+
     const animation = gsap.context(() => {
-      gsap.from('.halo', {
-        yPercent: -20,
-        scale: 1.06,
-        duration: 1.35,
-        ease: 'power3.out'
-      });
-      gsap.from('.intro > *', {
-        y: 18,
-        opacity: 0,
-        stagger: 0.12,
-        duration: 0.7,
-        delay: 0.18
-      });
+      if (halo) {
+        gsap.from(halo, {
+          yPercent: -20,
+          scale: 1.06,
+          duration: 1.35,
+          ease: 'power3.out'
+        });
+      }
+
+      if (introItems.length) {
+        gsap.from(introItems, {
+          y: 18,
+          opacity: 0,
+          stagger: 0.12,
+          duration: 0.7,
+          delay: 0.18
+        });
+      }
     }, hero);
 
     return () => animation.revert();
   }, []);
 }
+
 function useAboutIntroMotion() {
   useEffect(() => {
     let cancelled = false;
