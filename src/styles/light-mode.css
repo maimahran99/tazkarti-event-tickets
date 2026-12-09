@@ -1022,3 +1022,17 @@ html[data-theme="light"] .page-events .category-back-row :is(.category-back-belo
 
 /* Keep every text link free of underlines in both color themes. */
 html :is(a, a:hover, a:focus, a:active) { text-decoration: none !important; }
+
+html[data-theme="light"] .page-account {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+html[data-theme="light"] .page-account > .account-page {
+  flex: 1 0 auto;
+}
+
+html[data-theme="light"] .page-account > .site-footer {
+  margin-top: auto;
+}
