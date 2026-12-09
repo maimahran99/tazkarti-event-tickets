@@ -8,7 +8,7 @@ export default {
   'Contact Us': 'اتصل بنا', 'For inquiries, suggestions, or complaints, contact us at': 'للاستفسارات أو لإرسال اقتراحات أو شكاوى، يرجى الاتصال بنا على', 'Or fill in this form and we will get back to you.': 'أو قم بملء هذا النموذج، وسنعاود الاتصال بك.',
   'Subject*': 'الموضوع*', 'Name*': 'الاسم*', 'Email*': 'البريد الإلكتروني*', 'Mobile Number': 'رقم المحمول', 'FanID': 'رقم حساب تذكرتي', 'Message*': 'الرسالة*', 'Technical Support': 'الدعم الفني', 'Suggestion': 'اقتراحات', 'Complaint': 'شكاوى',
   'example@example.com': 'example@example.com',
-  'Register': 'تسجيل', 'Log in': 'تسجيل الدخول', 'Update data': 'تحديث البيانات', 'Select language': 'اختاري اللغة', 'Open menu': 'فتح القائمة', 'Close menu': 'إغلاق القائمة', 'Back to top': 'العودة للأعلى',
+  'Register': 'تسجيل', 'Log in': 'تسجيل الدخول', 'Update Information': 'تحديث البيانات', 'Select language': 'اختاري اللغة', 'Open menu': 'فتح القائمة', 'Close menu': 'إغلاق القائمة', 'Back to top': 'العودة للأعلى',
   'Switch to light mode': 'التبديل للوضع الفاتح', 'Switch to dark mode': 'التبديل للوضع الداكن',
   'Facebook': 'فيسبوك', 'Instagram': 'إنستجرام', 'Tazkarti on X': 'تذكرتي على X',
   'Tazkarti support': 'دعم تذكرتي', 'Let’s talk': 'خلينا نتكلم', 'Questions about tickets, events or your account? We’re here to help.': 'عندك سؤال عن التذاكر أو الفعاليات أو حسابك؟ إحنا هنا علشان نساعدك.',
