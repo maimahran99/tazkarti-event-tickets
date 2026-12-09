@@ -46,7 +46,7 @@ export default {
   'Event tickets': 'تذاكر الفعاليات', 'Make a night of it': 'ليلتك تستاهل الخروج',
   'Discover concerts, comedy and theatre across Egypt.': 'اكتشف حفلات موسيقية وعروض كوميدية ومسرحية في أنحاء مصر.',
   'Explore categories ↓': 'استكشف الفئات ↓', 'Browse by show or venue': 'تصفح حسب العرض أو المكان', 'Category not found': 'الفئة غير موجودة',
-  'Back to events': 'العودة إلى الفعاليات', '← All event categories': '→ كل فئات الفعاليات',
+  'Back to events': 'العودة إلى الفعاليات', '← All event categories': '→ كل الفعاليات',
   'Venue': 'المكان', 'All venues': 'كل الأماكن', 'Date': 'التاريخ', 'All dates': 'كل التواريخ', 'Search': 'بحث', 'Find a show': 'ابحث عن عرض',
   'Entertainment outlets': 'منافذ تذاكر الفعاليات', '7 entertainment outlets': '٧ منافذ مخصصة للفعاليات', 'Search outlets': 'ابحث عن منفذ', 'Search by outlet, district or address': 'ابحث باسم المنفذ أو المنطقة أو العنوان', 'No outlets match this search.': 'لا توجد منافذ تطابق البحث.', 'View on map ↗': 'عرض على الخريطة ↗',
   'Reset': 'إعادة تعيين', 'listing': 'فعالية', 'listings': 'فعاليات', 'match': 'مباراة', 'matches': 'مباريات',
