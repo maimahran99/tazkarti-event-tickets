@@ -236,7 +236,7 @@ function Footer({ theme }) {
       <div className="footer-social">
         <h2>{t("Follow us")}</h2>
         <div className="footer-social-links">
-          <a href="https://www.facebook.com/tazkarti/" aria-label={t("Facebook")}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .4-1.8 1.8-1.8h2V2.3c-.5-.1-1.6-.3-2.8-.3-3 0-5 1.9-5 5.2v2.3H7V13h3v9z" /></svg></a>
+          <a href="https://www.facebook.com/tazkarti/" target="_blank" aria-label={t("Facebook")}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .4-1.8 1.8-1.8h2V2.3c-.5-.1-1.6-.3-2.8-.3-3 0-5 1.9-5 5.2v2.3H7V13h3v9z" /></svg></a>
           <a href="https://www.instagram.com/tazkarti/" aria-label={t("Instagram")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" /></svg></a>
           <a href="https://x.com/tazkarti" aria-label={t("Tazkarti on X")}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.2h3.7l-8.1 9.2L24 22.8h-7.4l-5.8-7.6-6.7 7.6H.4l8.6-9.8L0 1.2h7.6l5.3 7 6-7Zm-1.3 19.5h2.1L6.9 3.2H4.7l12.9 17.5Z" /></svg></a>
         </div>
