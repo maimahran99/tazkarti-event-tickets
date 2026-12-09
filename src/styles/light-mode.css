@@ -663,7 +663,6 @@ html[data-theme="light"] .page-sports .sports :is(.back,small,.section-line p,.f
 html[data-theme="light"] .page-sports .sports .finder { border-color: #395042; background: #132019; color: #f5f5ed; }
 html[data-theme="light"] .page-sports .sports .finder label { color: #f5f5ed; }
 html[data-theme="light"] .page-sports .sports .finder select { border-color: #4c6253; background: #0c1510; color: #fff; }
-html[data-theme="light"] .page-sports .sports .finder button:not(.mobile-filter-apply) { border-color: #08783f; background: #08783f; color: #fff; }
 html[data-theme="light"] .page-sports .sports .mobile-filter-toggle { border-color: #39734c; background: linear-gradient(120deg,#123c25,#0d1b12); color: #f4f7f2; }
 html[data-theme="light"] .page-sports .sports .mobile-filter-toggle span { color: #a6dfb7; }
 html[data-theme="light"] .page-sports .sports .mobile-filter-panel.is-open { border-color: #395042 !important; background: #132019; }
